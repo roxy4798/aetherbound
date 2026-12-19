@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
-  "exportType": "PUBLISH-PLAN Option 2 (Clean Public Export — Gates 3 & 4 Verified)",
-  "generatedAt": "2026-12-19T07:29:59.819Z",
+  "exportType": "PUBLISH-PLAN Option 2 (Clean Public Export — Favicon Fix + Release Candidate)",
+  "generatedAt": "2026-12-19T07:42:51.371Z",
   "publicRepoUrl": "https://github.com/roxy4798/aetherbound",
   "liveDemoUrl": "https://roxy4798.github.io/aetherbound/",
   "sourceProvenance": {
     "branch": "junie/competition-readiness",
-    "canonicalHtmlSha256": "6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf",
-    "canonicalHtmlBytes": 11214310,
-    "note": "Synced docs from local archive without rewriting source Git history; canonical AETHERBOUND.html unchanged."
+    "canonicalHtmlSha256": "b0ff4b55933699e537fc6e853aa65515f3571c435942116b55c9678a3c684ffd",
+    "canonicalHtmlBytes": 11215618,
+    "note": "Inline SVG data-URI favicon added to src/page.html; canonical AETHERBOUND.html deterministically rebuilt."
   },
   "summary": {
     "exportedFilesExcludingManifest": 224,
     "totalFilesIncludingManifest": 225,
-    "totalBytesExcludingManifest": 68037802,
+    "totalBytesExcludingManifest": 68040418,
     "totalMiBExcludingManifest": 64.89,
     "largestFile": {
       "path": "AETHERBOUND.html",
-      "bytes": 11214310,
-      "sha256": "6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf"
+      "bytes": 11215618,
+      "sha256": "b0ff4b55933699e537fc6e853aa65515f3571c435942116b55c9678a3c684ffd"
     },
     "filesOver50MiB": 0
   },
   "keyChecksums": {
     "AETHERBOUND.html": {
-      "bytes": 11214310,
-      "sha256": "6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf"
+      "bytes": 11215618,
+      "sha256": "b0ff4b55933699e537fc6e853aa65515f3571c435942116b55c9678a3c684ffd"
     },
     "LICENSE": {
       "bytes": 11348,
@@ -126,8 +126,8 @@
     },
     {
       "path": "AETHERBOUND.html",
-      "bytes": 11214310,
-      "sha256": "6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf"
+      "bytes": 11215618,
+      "sha256": "b0ff4b55933699e537fc6e853aa65515f3571c435942116b55c9678a3c684ffd"
     },
     {
       "path": "AGENTS.md",
@@ -1166,8 +1166,8 @@
     },
     {
       "path": "src/page.html",
-      "bytes": 51809,
-      "sha256": "6767e50f05d85641e9684f5a184db087104601115818eaf5e5cbee656def689c"
+      "bytes": 53117,
+      "sha256": "897b9bbc20066e88e1c38c780245ea74aa09102f80d2d4f46992418acbc46016"
     },
     {
       "path": "src/plasma.js",
@@ -1227,7 +1227,7 @@
     {
       "path": "SHA256SUMS.txt",
       "bytes": 1736,
-      "sha256": "ea7e93ba37fda8e2170d09e7d7b1233f334990ac2a17cd28fbb968ade8720999"
+      "sha256": "57ad4803c24c5f0e0512aad598191ba1be9a7f89f14684c97ff64e01595d86d5"
     }
   ]
 }
