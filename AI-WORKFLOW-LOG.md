@@ -1,5 +1,14 @@
 # AETHERBOUND — Audit dan roadmap Junie
 
+## 19 Desember 2026 · Antigravity · Perbaikan Favicon SVG Inline & Gate 3B Release `v1.0.0-submission`
+
+Atas persetujuan eksplisit pemilik untuk perbaikan favicon di source & publikasi GitHub Release `v1.0.0-submission` (**zero** rekaman/upload video, Devpost submit, handoff Muse, atau biaya):
+
+1. Menyematkan `<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,...">` beridentitas AETHERBOUND (cakram obsidian, cincin gerhana emas, sayap serafik, inti bintang sian) di `src/page.html` (`+1.308` byte; visual/audio/gameplay yang dibekukan tidak disentuh; `0` URL `http://` di source) dan membangun ulang `AETHERBOUND.html` deterministik (**`11.215.618` byte**, SHA-256 **`b0ff4b55933699e537fc6e853aa65515f3571c435942116b55c9678a3c684ffd`**).
+2. Verifikasi offline lengkap pada `b0ff4b55`: static audit (`0` error/`0` HTTP hit), `8/8` `polish-tests source`, `11/11` `junie-warmup`, `6/6` `polish-tests browser`, `28/28` `wing-options`, `5/5` `wing-trace`, `5/5` `atomic-verify` (`p50 6,1 / p99 6,3 / max 66,8 ms`), Chrome & Edge `junie-lifecycle` (`3/3` + Victory + Retry), `junie-start-ready` (`0` shader/tekstur tersisa), dan smoke offline Chrome/Edge (`0` error, SVG terdekode).
+3. Push `d05a3024` ke `roxy4798/aetherbound` `main` dan verifikasi deploy Pages `https://github.com/roxy4798/aetherbound/actions/runs/50461261219` (`success`): `https://roxy4798.github.io/aetherbound/` menyajikan `HTTP 200`, wire gzip `8.375.313` byte, bodi terdekompresi `11.215.618` byte / SHA-256 `b0ff4b55...` (`matchesCanonical: true`); verifikasi penyamaran CDP Chrome `159` & Edge `159` membuktikan **`0` `/favicon.ico` probe, `0` HTTP `404`, `0` console error, `0` page error, `0` permintaan eksternal** (Chrome dingin menu `5.299 ms` / Start hangat `158 ms` / ulang menu `41 ms`; Edge dingin menu `6.395 ms` / Start hangat `123 ms` / ulang menu `38 ms`).
+4. Menyelaraskan dokumen + `SHA256SUMS.txt` + `EXPORT-MANIFEST.json` sebelum penandaan, membuat tag beranotasi `v1.0.0-submission` pada commit final `main`, dan memublikasikan GitHub Release publik https://github.com/roxy4798/aetherbound/releases/tag/v1.0.0-submission dengan lampiran `AETHERBOUND.html` (`11.215.618` byte) dan `SHA256SUMS.txt`.
+
 ## 19 Desember 2026 · Antigravity · Gate 4 Disetujui: Demo Juri GitHub Pages `https://roxy4798.github.io/aetherbound/`
 
 Atas persetujuan eksplisit pemilik untuk Gate 4 (deploy demo juri GitHub Pages saja; **zero** Release/tag, video, Devpost submit, atau biaya; `AETHERBOUND.html` tidak diubah: `11.214.310` byte SHA-256 `6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf`):
