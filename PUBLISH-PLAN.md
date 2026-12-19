@@ -150,7 +150,7 @@ Adopt **Option 2 (Clean Public Export)** combined with **Option 3 (GitHub norepl
 - **Tagline:** `Zero-install single-file 3D aerial boss duel built for high-throughput event booths.`
 
 ### Placeholders (Fill ONLY After Separate Owner Approvals)
-- **Public GitHub Repository URL:** `[PENDING_PUBLIC_GITHUB_URL]`
+- **Public GitHub Repository URL:** `https://github.com/roxy4798/aetherbound` *(verified public, Apache-2.0 detected, Gate 3 repo & push complete; Release/Pages/Video/Devpost still pending)*
 - **Public Live Demo URL (GitHub Pages):** `[PENDING_LIVE_DEMO_URL]`
 - **Offline Single-File Release Download URL:** `[PENDING_GITHUB_RELEASE_HTML_URL]`
 - **Public Gameplay Video URL (`<3 min`, YouTube):** `[PENDING_YOUTUBE_URL_UNDER_3MIN]`
@@ -231,11 +231,11 @@ Each external milestone below is **strictly gated** and requires separate explic
 - [ ] Test `AETHERBOUND.html` on at least one weaker non-RTX / integrated-GPU booth laptop (if available) and record honest cold-start/FPS observations.
 - [ ] Re-verify live Cloud9 × JetBrains Devpost Official Rules and JetBrains-tool eligibility before publishing.
 
-### Approval Gate 3 — Public Repository Creation & Push
-- [ ] Owner confirms target GitHub account (`roxy4798` vs. `rakairsan47`) and target public repository name (keeping private repo `roxy4798/cloud9-event-mini-game` private if desired).
-- [ ] Generate clean public export in a separate directory, re-run secret scan (`0` tokens/emails), verify `node build.cjs` inside the export produces exact SHA-256 `b82b4aab2bd5ee03e7ceffe702e5c2ec595c4ef10546c4ca7a873e4d0a29c7cb`, and verify `0` broken links in judge-facing docs.
-- [ ] **Owner explicitly approves `git push` to public GitHub** and creation of Release `v1.0.0-submission` with `AETHERBOUND.html` + `SHA256SUMS.txt`.
-- [ ] Verify GitHub automatically displays the `Apache-2.0` license badge and `.junie/guidelines.md`.
+### Approval Gate 3 — Public Repository Creation & Push (REPO & PUSH COMPLETE — RELEASE STILL PENDING)
+- [x] Owner approved target public repository `roxy4798/aetherbound` (keeping `roxy4798/cloud9-event-mini-game` private).
+- [x] Created empty public repository `https://github.com/roxy4798/aetherbound`, added `origin` in `C:\AETHERBOUND-public-export` only (`C:\AETHERBOUND` remains `0` remotes), pushed `main` (`9d2c7cc4766cb90c255f02eae8680584e5cd87b0`), and configured exact About description and `10` topics (`homepage` left unset, GitHub Pages `has_pages: false`, `0` releases, `0` tags).
+- [x] Verified live via GitHub API: `visibility: public`, `default_branch: main`, automatic `Apache-2.0` license detection, `.junie/guidelines.md` & `LOCAL-COMMIT-LEDGER.md` present, README renders all 3 hero stills, author & committer verified as `Raka Irsan Pratama <178382217+roxy4798@users.noreply.github.com>` (`authorLogin: roxy4798`, zero personal email).
+- [ ] **Still pending separate owner approval:** Tag `v1.0.0-submission` and publish GitHub Release attaching `AETHERBOUND.html` + `SHA256SUMS.txt`.
 
 ### Approval Gate 4 — Judge Live Demo Deployment
 - [ ] **Owner explicitly approves enabling GitHub Pages** on the public repository.
