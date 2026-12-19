@@ -1,5 +1,19 @@
 # AETHERBOUND — Audit dan roadmap Junie
 
+## 19 Desember 2026 · Antigravity · Paket Peluncuran Repo Publik Lokal (`PUBLIC-REPO-LAUNCH.md` & `LOCAL-COMMIT-LEDGER.md`)
+
+Melanjutkan commit `32e6c2c5` (sumber) & `4848347c` (ekspor `C:\AETHERBOUND-public-export`) secara 100% lokal (zero akses GitHub, repo baru, remote, push, deploy, upload, submit, atau biaya; `AETHERBOUND.html` tidak berubah: `11.214.310` byte, SHA-256 `6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf`):
+
+1. Menyusun [PUBLIC-REPO-LAUNCH.md](PUBLIC-REPO-LAUNCH.md) berisi rekomendasi nama repo **`roxy4798/aetherbound`** (vs `aetherbound-infernal-ascension` & menjaga `cloud9-event-mini-game` privat), draf About/topik/social preview, keputusan menyertakan [LOCAL-COMMIT-LEDGER.md](LOCAL-COMMIT-LEDGER.md) (`31` commit `2026-12-16` s.d. `2026-12-19` tanpa email/rahasia/path pribadi), draf Release `v1.0.0-submission`, rencana GitHub Pages tanpa workflow aktif, serta daftar perintah `[APPROVAL REQUIRED]`.
+2. Menaiktaraf layar pertama `README.md` di `C:\AETHERBOUND-public-export` dengan 3 still nyata terverifikasi, tabel bukti JetBrains Junie & atribusi terpisah, serta memperbarui `EXPORT-MANIFEST.json` & `SHA256SUMS.txt` (`224` berkas, `0` > `50 MiB`, `0` rahasia/email pribadi, `0` tautan rusak pada dokumen juri utama).
+
+## 19 Desember 2026 · Antigravity · Identitas Noreply & Commit Awal Ekspor Publik Lokal (`4848347c`)
+
+Melanjutkan commit `62ff7d92` pada `junie/competition-readiness` tanpa mengubah `AETHERBOUND.html` (`11.214.310` byte, SHA-256 `6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf`), konfigurasi Git global, konfigurasi lokal `C:\AETHERBOUND`, maupun arsip sejarah lokal (zero akses GitHub, push, publish, deploy, submit, record, upload, atau biaya):
+
+1. Menyetel identitas Git lokal khusus di `C:\AETHERBOUND-public-export` saja: `user.name = Raka Irsan Pratama`, `user.email = 178382217+roxy4798@users.noreply.github.com` (akun `roxy4798`, ID `178382217`, disediakan langsung oleh pemilik).
+2. Memverifikasi ulang audit rahasia/lisensi/ukuran/tautan pada ekspor (`222` berkas, `64,88 MiB`, `0` berkas > `50 MiB`, `0` token/email/PII, `0` tautan rusak pada `4` dokumen juri utama) dan membuat commit lokal awal pada cabang `main`: **`4848347c51737082bc7698223803a2cd3ab1ac13`** (`Initial public export of AETHERBOUND: Infernal Ascension`, `0` remote, pohon bersih, author & committer terverifikasi menggunakan email noreply pemilik, atribusi terpisah Pemilik/Junie/Codex/Antigravity/Muse terjaga dalam dokumen).
+
 ## 19 Desember 2026 · Antigravity · Audit Maksimum Tingkat Kejuaraan & Penguatan Paket Juri (`6639a210`)
 
 Melanjutkan commit `2416d26` pada `junie/competition-readiness` (baseline visual/audio `847b04e` tetap dibekukan; zero perekaman, push, deploy, upload, submit, akses GitHub, atau biaya):

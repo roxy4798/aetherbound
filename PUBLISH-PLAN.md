@@ -47,7 +47,7 @@ Adopt **Option 2 (Clean Public Export)** combined with **Option 3 (GitHub norepl
 ### Account & Target Repository Naming
 - **Local Git verification:** `C:\AETHERBOUND/.git/config` has **`0` remotes**. Neither `roxy4798/cloud9-event-mini-game` nor `rakairsan47/AETHERBOUND` is attached locally.
 - **Owner decision required:** Confirm which GitHub account will host the public submission repository (`roxy4798` vs. `rakairsan47`) and whether existing private repo `roxy4798/cloud9-event-mini-game` remains private (recommended: keep private workspace private and create a clean public submission repository).
-- **Recommended public repository name:** `aetherbound-infernal-ascension` (or `aetherbound`).
+- **Recommended public repository name:** **`roxy4798/aetherbound`** (fallback alternative: `roxy4798/aetherbound-infernal-ascension`; keep `roxy4798/cloud9-event-mini-game` private). Full GitHub About copy, topics, social preview spec, Release `v1.0.0-submission` notes, inert Pages YAML, and exact `[APPROVAL REQUIRED]` push commands are prepared in [PUBLIC-REPO-LAUNCH.md](PUBLIC-REPO-LAUNCH.md).
 - **Branch strategy:**
   - Default branch: `main` (clean public submission source + `AETHERBOUND.html`).
   - Optional future changes after export: short-lived feature branch → PR/merge into `main` using GitHub noreply email.
@@ -219,10 +219,10 @@ We enforced strict verification-first development and honest, separate contribut
 
 Each external milestone below is **strictly gated** and requires separate explicit owner approval before execution:
 
-### Approval Gate 1 — Historical Commit Email & Export Strategy
-- [ ] Owner confirms **Option 2 (Clean Public Export, `218` files, `64.78 MiB`, zero rewrite of `C:\AETHERBOUND`)** vs. Option 2B.
-- [ ] Owner provides or confirms their GitHub `@users.noreply.github.com` email address for the public export repo and future local commits.
-- [ ] Owner decides whether to include a redacted chronological commit log (`LOCAL-GIT-LOG.txt`, stripped of emails) inside the public export for post-2026-11-17 judge visibility.
+### Approval Gate 1 — Historical Commit Email & Export Strategy (RESOLVED LOCALLY)
+- [x] Owner confirmed Option 2 Clean Public Export (`C:\AETHERBOUND-public-export`, `222` files, `64.88 MiB`, zero rewrite of `C:\AETHERBOUND`).
+- [x] Owner provided verified GitHub noreply identity (`roxy4798`, ID `178382217`): `Raka Irsan Pratama <178382217+roxy4798@users.noreply.github.com>` configured locally in `C:\AETHERBOUND-public-export` ONLY and committed on `main` (`4848347c51737082bc7698223803a2cd3ab1ac13`, `0` remotes, clean tree; global Git config and `C:\AETHERBOUND` config untouched).
+- [x] Redacted chronological commit ledger ([LOCAL-COMMIT-LEDGER.md](LOCAL-COMMIT-LEDGER.md) — `31` commits from `2026-12-16` to `2026-12-19`, zero emails/secrets/session IDs) included in clean public export to strengthen post-2026-11-17 eligibility and Best AI-Powered Workflow Story evidence.
 
 ### Approval Gate 2 — Human Playtest, Audio Listening & Hardware Verdict (Currently UNVERIFIED)
 - [ ] Owner + at least 1 uncoached first-time player play `AETHERBOUND.html` (`b82b4aab`) in Chrome/Edge (`Booth 3-Btn` and `Standard`) and verify fun, fairness, control clarity, and real `<3 min` completion/retry.
@@ -269,6 +269,7 @@ Prepared and re-synced locally on 2026-12-19 following Option 2 above (local onl
   - Core suites from export: `qa/junie-warmup.cjs` (`11/11`), unit tests (`52/52`), `rules`, `boss-tells` (`12/12`), `opening-timeline`, `meshes`, `collision-natural-path`, `capture-data-test`, and `balance` (`5` tiers) — **all passed (`0` exit)**.
   - Offline `file://` smoke test on exported `AETHERBOUND.html` (Chrome `159` & Edge `159`, zero recording): live 3D menu, `Dawn → Tempest` route switch, `Booth 3-Btn` switch, `Take Flight` (`warmed: true`, `progs: 86`, `HP 100 / score 0`), `Esc → Restart` (`HP 100 / score 0`), `Esc → Home` (`particles: 0`, `evo: 0`, `atomic: false`), `0` errors, `0` external requests.
 - **Privacy & license audit on export:** `0` secret tokens, `0` credential assignments, `0` emails, `0` OS usernames/hostnames, `0` private IPs, `0` UUIDs; `Apache-2.0` root `LICENSE` (`202` lines), `NOTICE`, `package.json`, full `SIL OFL 1.1` text in `fonts/LICENSES.txt`, and `.junie/guidelines.md` verified.
-- **Git status in `C:\AETHERBOUND-public-export`:** Initialized cleanly on branch **`main`** (`git init -b main`), **`0` remotes**, **`0` commits (uncommitted)**. Left uncommitted intentionally because no verified owner `@users.noreply.github.com` address exists in local approved docs (personal Gmail not used; no fake identity invented).
+- **Git status in `C:\AETHERBOUND-public-export`:** Initialized and committed locally on branch **`main`** at commit **`4848347c51737082bc7698223803a2cd3ab1ac13`** (`Initial public export of AETHERBOUND: Infernal Ascension`), clean tree (`0` dirty files), **`0` remotes**, author & committer **`Raka Irsan Pratama <178382217+roxy4798@users.noreply.github.com>`** (configured strictly in export repo `.git/config`; global Git config and `C:\AETHERBOUND` local config untouched). Separate Owner, JetBrains Junie, Codex, Antigravity, and Muse (`None`) attribution docs preserved intact inside the commit.
+- **Public repo launch package:** [PUBLIC-REPO-LAUNCH.md](PUBLIC-REPO-LAUNCH.md) (repo name comparison recommending `roxy4798/aetherbound`, About/topics/social preview spec, Release `v1.0.0-submission` draft, inert GitHub Pages plan with zero `.github/workflows/` created, and `[APPROVAL REQUIRED]` command checklist), [LOCAL-COMMIT-LEDGER.md](LOCAL-COMMIT-LEDGER.md), and judge-first hero [README.md](README.md) with verified inline stills prepared inside `C:\AETHERBOUND-public-export` (`224` files total including manifest/checksums, `0` files > `50 MiB`).
 - **GitHub Pages automation:** No `.github/workflows/` file created yet; remains inert until owner approves Gate 4.
 
