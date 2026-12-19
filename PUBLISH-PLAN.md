@@ -1,7 +1,7 @@
 # AETHERBOUND: Infernal Ascension — Local Publish Preparation Plan
 
-> **STATUS: LOCAL PREPARATION PLAN ONLY — NOTHING PUBLISHED, PUSHED, DEPLOYED, RECORDED, UPLOADED, OR SUBMITTED.**
-> No GitHub access occurred. No Git history was rewritten. No external services or paid tools were used. Every external action below requires separate, explicit owner approval.
+> **STATUS: GATE 3 PUBLIC REPO (`https://github.com/roxy4798/aetherbound`) & GATE 4 LIVE GITHUB PAGES DEMO (`https://roxy4798.github.io/aetherbound/`) COMPLETE. RELEASE (GATE 3B), VIDEO (GATE 5), HUMAN VERDICT (GATE 2) & DEVPOST SUBMIT (GATE 6) STILL PENDING.**
+> Local archive `C:\AETHERBOUND` remains untouched (`0` remotes, zero Git history rewrite). Zero Release/tag created, zero video recorded/uploaded, zero Devpost submission, zero paid tools or extra cost. Every remaining external gate requires separate, explicit owner approval.
 
 ---
 
@@ -65,7 +65,7 @@ Adopt **Option 2 (Clean Public Export)** combined with **Option 3 (GitHub norepl
 ### GitHub Repository Metadata & Release Plan
 - **Visibility:** Public (only after owner approval).
 - **About description:** `Zero-install, offline single-file WebGL2 3D aerial boss duel (Linn vs. Vesper) built for event booths — Cloud9 x JetBrains Hackathon 2026 (Category 3).`
-- **About website URL:** `[PENDING_LIVE_DEMO_URL]` (GitHub Pages URL once deployed).
+- **About website URL:** `https://roxy4798.github.io/aetherbound/` *(live & verified via GitHub API, Gate 4 complete)*.
 - **Topics:** `webgl2`, `threejs`, `browser-game`, `offline-first`, `single-file-html`, `boss-rush`, `blender`, `jetbrains-junie`, `apache-2-0`, `cloud9-jetbrains-hackathon`.
 - **License visibility:** Root `LICENSE` is exact official Apache-2.0 (`202` lines) so GitHub automatically shows the `Apache-2.0 license` sidebar badge.
 - **Release & Tag plan:**
@@ -101,7 +101,7 @@ Adopt **Option 2 (Clean Public Export)** combined with **Option 3 (GitHub norepl
 
 ## 5. Under-3-Minute Public YouTube Video Plan (Planned Only — Not Recorded, Not Uploaded)
 
-- **Hard rules:** Under `3:00` (`target 2:40` / `160 s`), **Public** (or per exact Devpost visibility rule — Devpost requires public YouTube/Vimeo), **100% real gameplay** captured directly from the verified final `AETHERBOUND.html` SHA-256 (`b82b4aab...`), live audible game audio (zero fake stock audio), recorded **ONLY after** owner lifts the no-recording hold and completes human playtesting + human audio listening.
+- **Hard rules:** Under `3:00` (`target 2:40` / `160 s`), **Public** (or per exact Devpost visibility rule — Devpost requires public YouTube/Vimeo), **100% real gameplay** captured directly from the verified final `AETHERBOUND.html` SHA-256 (`6639a210...`), live audible game audio (zero fake stock audio), recorded **ONLY after** owner lifts the no-recording hold and completes human playtesting + human audio listening.
 - **Capture spec (when authorized):** `1920×1080` at `60 fps` (or `1280×720` `60 fps` if needed for zero recorder hitch), clean desktop audio + separate balanced voiceover track (ducking game audio `-8 dB` only during narration while letting Vesper's demon voice and Atomic Finale hit full impact!).
 
 ### Shot List & Timecoded Storyboard (`2:40` Total)
@@ -150,8 +150,8 @@ Adopt **Option 2 (Clean Public Export)** combined with **Option 3 (GitHub norepl
 - **Tagline:** `Zero-install single-file 3D aerial boss duel built for high-throughput event booths.`
 
 ### Placeholders (Fill ONLY After Separate Owner Approvals)
-- **Public GitHub Repository URL:** `https://github.com/roxy4798/aetherbound` *(verified public, Apache-2.0 detected, Gate 3 repo & push complete; Release/Pages/Video/Devpost still pending)*
-- **Public Live Demo URL (GitHub Pages):** `[PENDING_LIVE_DEMO_URL]`
+- **Public GitHub Repository URL:** `https://github.com/roxy4798/aetherbound` *(verified public, `Apache-2.0` detected, Gate 3 repo & push complete; Release/tag `v1.0.0-submission` still pending)*
+- **Public Live Demo URL (GitHub Pages):** `https://roxy4798.github.io/aetherbound/` *(verified live HTTPS `200`, byte-identical SHA-256 `6639a210...`, incognito Chrome & Edge verified, Gate 4 complete)*
 - **Offline Single-File Release Download URL:** `[PENDING_GITHUB_RELEASE_HTML_URL]`
 - **Public Gameplay Video URL (`<3 min`, YouTube):** `[PENDING_YOUTUBE_URL_UNDER_3MIN]`
 - **Optional AI Workflow Story URL (Bonus Track):** `[PENDING_WORKFLOW_STORY_URL]`
@@ -207,9 +207,9 @@ We enforced strict verification-first development and honest, separate contribut
 | Category 3: Event Mini Game fit (`start → play → score → clean reset`, ideal `<3 min`) | Verified locally (`98.7–119.7 s` automated Booth 3-Btn Victory + clean reset) | Verify real human turn time & comprehension |
 | Significant update after `2026-11-17` | Verified locally (major Dec 2026 V7 overhaul, 32 Blender meshes, Klatt audio, Atomic Finale, parallel warmup) | Include redacted local chronological log in public export |
 | Qualifying JetBrains tool usage | JetBrains Junie commits (`4fda8ff`, `c28e95f`, `7414cc9c`), `.junie/guidelines.md`, and `qa/junie-*.cjs` verified locally (WebStorm not claimed) | Re-confirm Junie qualifies cleanly under live Devpost Official Rules |
-| Open-source license detected in public repo | Official `Apache-2.0` root `LICENSE` + `NOTICE` + `package.json` + verbatim `SIL OFL 1.1` font notices ready | Verify GitHub displays `Apache-2.0` badge after public repo push |
-| Public repository with source, assets & run instructions | Clean `64.78 MiB` (`218` files) export scope verified; `0` secrets | Owner approves Option 2 export & public push |
-| Judge-accessible working build (no login/paywall) | Single-file offline `AETHERBOUND.html` (`10.69 MiB`) ready | Owner approves GitHub Pages deploy & checks live URL |
+| Open-source license detected in public repo | Verified live on `roxy4798/aetherbound`: GitHub auto-detects `Apache-2.0` from root `LICENSE` + `NOTICE` + verbatim `SIL OFL 1.1` font notices | Complete |
+| Public repository with source, assets & run instructions | Verified live at `https://github.com/roxy4798/aetherbound` (`main`, `0` secrets, noreply author) | Optional Release `v1.0.0-submission` (Gate 3B) |
+| Judge-accessible working build (no login/paywall) | Verified live at `https://roxy4798.github.io/aetherbound/` (`HTTP 200`, byte-identical `AETHERBOUND.html`, incognito Chrome & Edge verified) | Complete (offline Release asset pending Gate 3B) |
 | Public `<3 min` gameplay video on YouTube | `2:40` storyboard & VO script ready | Owner lifts no-recording hold, records real gameplay & uploads |
 | Deadline compliance (`13 Jan 2027 02:00 WIB`, internal target `11 Jan 2027`) | On schedule (local candidate verified `2026-12-19`) | Complete all 6 owner gates on or before `11 Jan 2027` |
 
@@ -225,7 +225,7 @@ Each external milestone below is **strictly gated** and requires separate explic
 - [x] Redacted chronological commit ledger ([LOCAL-COMMIT-LEDGER.md](LOCAL-COMMIT-LEDGER.md) — `31` commits from `2026-12-16` to `2026-12-19`, zero emails/secrets/session IDs) included in clean public export to strengthen post-2026-11-17 eligibility and Best AI-Powered Workflow Story evidence.
 
 ### Approval Gate 2 — Human Playtest, Audio Listening & Hardware Verdict (Currently UNVERIFIED)
-- [ ] Owner + at least 1 uncoached first-time player play `AETHERBOUND.html` (`b82b4aab`) in Chrome/Edge (`Booth 3-Btn` and `Standard`) and verify fun, fairness, control clarity, and real `<3 min` completion/retry.
+- [ ] Owner + at least 1 uncoached first-time player play `AETHERBOUND.html` (`6639a210`) in Chrome/Edge (`Booth 3-Btn` and `Standard`) and verify fun, fairness, control clarity, and real `<3 min` completion/retry.
 - [ ] Human listens directly on both booth speakers and headphones across title, stacked combat, Vesper Klatt demon voices, ultimates, and Atomic Finale.
 - [ ] Physical monitor visual check for motion clarity / ghosting.
 - [ ] Test `AETHERBOUND.html` on at least one weaker non-RTX / integrated-GPU booth laptop (if available) and record honest cold-start/FPS observations.
@@ -237,10 +237,12 @@ Each external milestone below is **strictly gated** and requires separate explic
 - [x] Verified live via GitHub API: `visibility: public`, `default_branch: main`, automatic `Apache-2.0` license detection, `.junie/guidelines.md` & `LOCAL-COMMIT-LEDGER.md` present, README renders all 3 hero stills, author & committer verified as `Raka Irsan Pratama <178382217+roxy4798@users.noreply.github.com>` (`authorLogin: roxy4798`, zero personal email).
 - [ ] **Still pending separate owner approval:** Tag `v1.0.0-submission` and publish GitHub Release attaching `AETHERBOUND.html` + `SHA256SUMS.txt`.
 
-### Approval Gate 4 — Judge Live Demo Deployment
-- [ ] **Owner explicitly approves enabling GitHub Pages** on the public repository.
-- [ ] Verify live HTTPS URL loads cleanly in incognito Chrome and Edge (no login, no CORS/CSP errors, full audio on user gesture, clean duel + reset).
-- [ ] Update `[PENDING_LIVE_DEMO_URL]` in public `README.md` and Devpost draft.
+### Approval Gate 4 — Judge Live Demo Deployment (COMPLETED 2026-12-19)
+- [x] Owner explicitly approved enabling GitHub Pages (`build_type: workflow`, zero duplicate `11 MB` blob in Git) on `roxy4798/aetherbound`.
+- [x] Added `.github/workflows/pages.yml` (`push` on `main` + `workflow_dispatch`; `contents: read`, `pages: write`, `id-token: write`; `checkout@v4`, `configure-pages@v5`, `upload-pages-artifact@v3`, `deploy-pages@v4`; artifact `_site/index.html` copied strictly from `AETHERBOUND.html`), pushed `249316b37172e4e4aa8197f8769f6fbb57eddbf4`, and deployed via Actions run `https://github.com/roxy4798/aetherbound/actions/runs/50459346998` (`conclusion: success`).
+- [x] Verified live HTTPS `https://roxy4798.github.io/aetherbound/` returns HTTP `200`, `text/html; charset=utf-8`, Fastly gzip wire transfer `8,374,369` bytes (`7.99 MiB`), and decompressed body `11,214,310` bytes / SHA-256 `6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf` (exact byte-for-byte match, zero Pages modification).
+- [x] Verified in fresh incognito/no-login **Google Chrome `159`** and **Microsoft Edge `159`** (zero recording, zero script injection): menu renders, all 3 selectors cycle (`Dawn → Tempest`, `Vanguard → Tempest`, `Standard → Booth 3-Btn`), `Take Flight` enters duel (`warmed: true`, `progs: 86`, `HP 100 / score 0`), attack advances duel, `Esc → Restart` & `Esc → Home` reset cleanly, `0` external host requests, `0` JS `pageerror`s (only benign browser auto-probe `https://roxy4798.github.io/favicon.ico` → `404` on user-site root; canonical HTML kept untouched). Honest live HTTPS timings (RTX 4050, incognito fetching `8.37 MB` gzip): Chrome cold menu `5,401 ms`, warmed Start `160 ms`, immediate Start `1,896 ms` (warm reload immediate `2,130 ms`, warm menu-return Start `68 ms`); Edge cold menu `7,994 ms`, warmed Start `100 ms`, immediate Start `1,461 ms` (warm reload immediate `1,370 ms`, warm menu-return Start `55 ms`).
+- [x] Set GitHub About website to `https://roxy4798.github.io/aetherbound/` and updated public `README.md`, `SUBMISSION-DRAFT.md`, `PUBLISH-PLAN.md`, `PUBLIC-REPO-LAUNCH.md`, `COMPETITION-PACKAGE.md`, `QA.md`, and `AI-WORKFLOW-LOG.md`.
 
 ### Approval Gate 5 — Under-3-Minute Public Video Recording & YouTube Upload
 - [ ] **Owner explicitly lifts the no-recording hold.**
@@ -271,5 +273,5 @@ Prepared and re-synced locally on 2026-12-19 following Option 2 above (local onl
 - **Privacy & license audit on export:** `0` secret tokens, `0` credential assignments, `0` emails, `0` OS usernames/hostnames, `0` private IPs, `0` UUIDs; `Apache-2.0` root `LICENSE` (`202` lines), `NOTICE`, `package.json`, full `SIL OFL 1.1` text in `fonts/LICENSES.txt`, and `.junie/guidelines.md` verified.
 - **Git status in `C:\AETHERBOUND-public-export`:** Initialized and committed locally on branch **`main`** at commit **`4848347c51737082bc7698223803a2cd3ab1ac13`** (`Initial public export of AETHERBOUND: Infernal Ascension`), clean tree (`0` dirty files), **`0` remotes**, author & committer **`Raka Irsan Pratama <178382217+roxy4798@users.noreply.github.com>`** (configured strictly in export repo `.git/config`; global Git config and `C:\AETHERBOUND` local config untouched). Separate Owner, JetBrains Junie, Codex, Antigravity, and Muse (`None`) attribution docs preserved intact inside the commit.
 - **Public repo launch package:** [PUBLIC-REPO-LAUNCH.md](PUBLIC-REPO-LAUNCH.md) (repo name comparison recommending `roxy4798/aetherbound`, About/topics/social preview spec, Release `v1.0.0-submission` draft, inert GitHub Pages plan with zero `.github/workflows/` created, and `[APPROVAL REQUIRED]` command checklist), [LOCAL-COMMIT-LEDGER.md](LOCAL-COMMIT-LEDGER.md), and judge-first hero [README.md](README.md) with verified inline stills prepared inside `C:\AETHERBOUND-public-export` (`224` files total including manifest/checksums, `0` files > `50 MiB`).
-- **GitHub Pages automation:** No `.github/workflows/` file created yet; remains inert until owner approves Gate 4.
+- **GitHub Pages automation (Gate 4 complete):** `.github/workflows/pages.yml` deployed on `roxy4798/aetherbound` (`main`, `build_type: workflow`, `https://roxy4798.github.io/aetherbound/`), bringing clean export inventory to `225` files (`0` files > `50 MiB`, canonical `AETHERBOUND.html` untouched at `11,214,310` bytes, SHA-256 `6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf`).
 

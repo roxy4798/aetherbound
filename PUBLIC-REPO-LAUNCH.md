@@ -1,7 +1,7 @@
 # AETHERBOUND — Public GitHub Repository Launch Package (Local Only)
 
-> **STATUS: GATE 3 REPO & PUSH EXECUTED (`https://github.com/roxy4798/aetherbound`, public, `main`, `Apache-2.0` detected).**
-> Website field remains unset, GitHub Pages remains disabled (`has_pages: false`), Release/tag `v1.0.0-submission` is NOT created, video is NOT recorded/uploaded, and Devpost is NOT submitted. Steps D–F below remain strictly **`[APPROVAL REQUIRED]`**.
+> **STATUS: GATE 3 PUBLIC REPO (`https://github.com/roxy4798/aetherbound`) & GATE 4 LIVE GITHUB PAGES DEMO (`https://roxy4798.github.io/aetherbound/`) EXECUTED AND VERIFIED.**
+> Release/tag `v1.0.0-submission` (Gate 3B), `<3 min` gameplay video (Gate 5), human playtest/audio verdict (Gate 2), and Devpost submission (Gate 6) are NOT executed and remain strictly **`[APPROVAL REQUIRED]`**.
 
 ---
 
@@ -23,8 +23,7 @@
 > `AETHERBOUND: Infernal Ascension — Zero-install, offline single-file 3D WebGL2 aerial boss duel for event booths (Cloud9 x JetBrains Hackathon, Category 3).`
 
 ### Website Field (GitHub About)
-- Placeholder until Gate 4 deploy: `[PENDING_LIVE_DEMO_URL]`
-- Target once GitHub Pages is approved and live: `https://roxy4798.github.io/aetherbound/`
+- **Live & Verified (Gate 4):** https://roxy4798.github.io/aetherbound/ (set on `roxy4798/aetherbound` via `gh repo edit --homepage`, verified via GitHub API `homepage` + `has_pages: true`).
 
 ### GitHub Topics / Tags (10 topics)
 `webgl2`, `threejs`, `browser-game`, `offline-first`, `single-file-html`, `boss-rush`, `blender`, `jetbrains-junie`, `apache-2-0`, `cloud9-jetbrains-hackathon`
@@ -102,56 +101,21 @@ Full file checksums for source, license, and documentation files are attached in
 
 ---
 
-## 5. GitHub Pages Judge Demo Plan (Inert Documentation Only — Zero Workflow File Created)
+## 5. GitHub Pages Judge Demo — Deployed & Verified (Gate 4 Complete)
 
-**Policy:** No `.github/workflows/` file exists in `C:\AETHERBOUND-public-export` to guarantee zero accidental auto-publishing. Only add the workflow (or enable Pages) after owner explicitly approves Gate 4.
+**Executed Workflow (`.github/workflows/pages.yml` on `roxy4798/aetherbound` `main`):**
+- Enabled GitHub Pages with `build_type: workflow` (`https_enforced: true`), deploying strictly `_site/index.html` copied from canonical `AETHERBOUND.html` (zero duplicate `11 MB` blob in Git; triggers `push` on `main` + `workflow_dispatch`; permissions `contents: read`, `pages: write`, `id-token: write`; official actions `checkout@v4`, `configure-pages@v5`, `upload-pages-artifact@v3`, `deploy-pages@v4`).
+- Initial deploy workflow run: `https://github.com/roxy4798/aetherbound/actions/runs/50459346998` (`conclusion: success`, `headSha: 249316b37172e4e4aa8197f8769f6fbb57eddbf4`).
+- Served HTTPS verification (`https://roxy4798.github.io/aetherbound/`): HTTP `200`, `text/html; charset=utf-8`, `cache-control: max-age=600`, Fastly gzip wire transfer `8,374,369` bytes (`7.99 MiB`), decompressed body `11,214,310` bytes, SHA-256 `6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf` — **exact byte-for-byte match with canonical `AETHERBOUND.html` (`matchesCanonicalBytes: true`, zero Pages HTML modification)**.
 
-### Recommended Deployment Path (Zero Duplicate `11 MB` Copy in Git)
-Once owner approves Gate 4, choose one of two free zero-login methods:
-- **Option P1 (GitHub Actions Pages — clean root URL `https://roxy4798.github.io/aetherbound/`):**
-  In GitHub Settings → Pages → Source: **GitHub Actions**, then add the inert workflow below as `.github/workflows/pages.yml` on `main`:
-  ```yaml
-  # INERT DRAFT ONLY — DO NOT ADD TO REPO UNTIL OWNER APPROVES GATE 4
-  name: Deploy Judge Demo to GitHub Pages
-  on:
-    workflow_dispatch:
-  permissions:
-    contents: read
-    pages: write
-    id-token: write
-  concurrency:
-    group: pages
-    cancel-in-progress: true
-  jobs:
-    deploy:
-      environment:
-        name: github-pages
-        url: ${{ steps.deployment.outputs.page_url }}
-      runs-on: ubuntu-latest
-      steps:
-        - uses: actions/checkout@v4
-        - run: |
-            mkdir -p _site
-            cp AETHERBOUND.html _site/index.html
-            cp AETHERBOUND.html _site/AETHERBOUND.html
-            cp SHA256SUMS.txt _site/SHA256SUMS.txt
-        - uses: actions/upload-pages-artifact@v3
-          with:
-            path: _site
-        - id: deployment
-          uses: actions/deploy-pages@v4
-  ```
-  *(Note: `workflow_dispatch` only — manual trigger by owner, never auto-publishes on accidental push!)*
-- **Option P2 (Zero Actions — Branch Root):**
-  GitHub Settings → Pages → Source: **Deploy from a branch** → `main` / `/ (root)`. Judge demo URL is `https://roxy4798.github.io/aetherbound/AETHERBOUND.html` (no extra workflow needed).
-
-### Incognito Chrome & Edge Verification Checklist (After Gate 4 Approval)
-- [ ] Open live HTTPS URL in **Incognito Google Chrome** AND **InPrivate Microsoft Edge** (zero GitHub login).
-- [ ] Confirm HTTP `200`, `0` console/page errors, `0` failed/third-party requests in DevTools Network tab (only the single HTML load).
-- [ ] Verify live 3D Meridian Sanctum menu renders Linn and Vesper cleanly, all 3 selectors (`SKY ROUTE`, `LOADOUT`, `CONTROLS`) visibly work, and audio unlocks cleanly on user click.
-- [ ] Measure honest cold first-load download (`10.69 MiB`) + cold Start (`~4.2–5.4 s` on RTX 4050) and warm restart (`< 100 ms`).
-- [ ] Play through menu → combat → `Esc → Restart` (`HP 100 / score 0`) → `Esc → Title` (`0` leftovers) with zero errors.
-- [ ] Confirm offline fallback: download `AETHERBOUND.html` from Release `v1.0.0-submission`, verify SHA-256 `6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf`, and open via `file://` offline.
+### Incognito Chrome & Edge Verification Receipt (Completed 2026-12-19, Zero Recording)
+- [x] Opened `https://roxy4798.github.io/aetherbound/` in fresh incognito/no-login **Google Chrome `159`** AND **Microsoft Edge `159`** (zero cookies/login/script injection).
+- [x] Confirmed HTTP `200`, `0` JS `pageerror`s, `0` external third-party host requests (only `https://roxy4798.github.io/aetherbound/` plus inline `data:`/`blob:` URIs). *Honest note:* both browsers auto-probe root `https://roxy4798.github.io/favicon.ico` → `404` (benign browser root favicon probe; canonical `AETHERBOUND.html` intentionally untouched to keep exact `6639a210` SHA-256).
+- [x] Verified live 3D Meridian Sanctum menu renders cleanly, all 3 selectors cycle (`Dawn → Tempest`, `Vanguard → Tempest`, `Standard → Booth 3-Btn`), `Take Flight` launches duel (`warmed: true`, `progs: 86`, `HP 100 / score 0`), live attack advances duel clock, `Esc → Restart` resets to `HP 100 / score 0`, and `Esc → Home` clears cleanly (`particles: 0`, `evo: 0`, `atomic: false`).
+- [x] Measured honest live HTTPS timings (RTX 4050 Laptop, incognito ephemeral context downloading `8.37 MB` gzip):
+  - **Chrome `159`:** Cold menu `5,401 ms` (`dcl 5,316 ms`), background `combatWarmed` `15,415 ms`, warmed Start **`160 ms`**, cold immediate Start **`1,896 ms`**; warm reload menu `4,824 ms`, immediate Start **`2,130 ms`** (2nd tab `1,974 ms`), warm menu-return → Start **`68 ms`**.
+  - **Edge `159`:** Cold menu `7,994 ms` (`dcl 7,867 ms`), background `combatWarmed` `16,945 ms`, warmed Start **`100 ms`**, cold immediate Start **`1,461 ms`**; warm reload menu `5,116 ms`, immediate Start **`1,370 ms`** (2nd tab `1,380 ms`), warm menu-return → Start **`55 ms`**.
+- [ ] Offline fallback Release download: pending Gate 3B (`v1.0.0-submission` Release not yet created).
 
 ---
 
@@ -174,8 +138,8 @@ git push origin v1.0.0-submission
 ```
 - In GitHub Releases → **Draft a new release** → select tag `v1.0.0-submission`, paste Section 4 Release Notes, upload `AETHERBOUND.html` (`11,214,310` bytes) and `SHA256SUMS.txt`, and publish.
 
-### Step E — Enable GitHub Pages Judge Demo `[APPROVAL REQUIRED — Gate 4]`
-- Follow Section 5 (Option P1 manual `workflow_dispatch` Pages workflow OR Option P2 `main` root branch Pages) and complete the Incognito Chrome + Edge checklist above.
+### Step E — Enable GitHub Pages Judge Demo (`COMPLETED — Gate 4`)
+- [x] Enabled GitHub Pages (`build_type: workflow`), pushed `.github/workflows/pages.yml` (`249316b37172e4e4aa8197f8769f6fbb57eddbf4`), deployed via Actions run `50459346998` (`success`), verified live URL https://roxy4798.github.io/aetherbound/ (`HTTP 200`, byte-identical SHA-256 `6639a210...`) in incognito Chrome `159` and Edge `159`, and set GitHub About website field to `https://roxy4798.github.io/aetherbound/`.
 
 ### Step F — Record/Upload `<3 min` Video & Submit Devpost `[APPROVAL REQUIRED — Gates 5 & 6]`
 - Complete human playtest & audio review (Gate 2), lift no-recording hold and upload `<3 min` public YouTube video (Gate 5), replace all `[PENDING_*]` URLs in `README.md` and `PUBLISH-PLAN.md` Devpost draft, re-verify live Devpost rules, and submit (Gate 6 — internal ready target **`11 Jan 2027`**, official deadline **`13 Jan 2027 02:00 WIB`**).

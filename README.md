@@ -4,9 +4,9 @@
 
 `License: Apache-2.0` · `Format: Single-File Offline HTML (11.21 MB)` · `Engine: Three.js 0.187.0 (MIT)` · `Fonts: SIL OFL 1.1` · `Target: Cloud9 × JetBrains Hackathon 2026 — Category 3: Event Mini Game`
 
-> **Status:** Local submission candidate (`AETHERBOUND.html`, SHA-256 `6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf`).
-> **Live Judge Demo:** `[PENDING_LIVE_DEMO_URL]` · **Demo Video (`<3 min`):** `[PENDING_YOUTUBE_URL_UNDER_3MIN]` · **Offline Release:** `[PENDING_GITHUB_RELEASE_HTML_URL]`
-> Human playtesting, direct human audio listening, weaker non-RTX booth hardware testing, and physical monitor motion checks remain honestly tracked as **PENDING / UNVERIFIED** in [COMPETITION-PACKAGE.md](COMPETITION-PACKAGE.md).
+> **Status:** Public repository ([roxy4798/aetherbound](https://github.com/roxy4798/aetherbound), `Apache-2.0`) and live GitHub Pages judge demo verified (`AETHERBOUND.html`, SHA-256 `6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf`, exact byte-for-byte match).
+> **Live Judge Demo (No Login):** https://roxy4798.github.io/aetherbound/ · **Demo Video (`<3 min`):** `[PENDING_YOUTUBE_URL_UNDER_3MIN]` · **Offline Release:** `[PENDING_GITHUB_RELEASE_HTML_URL]`
+> Human playtesting, direct human audio listening, weaker non-RTX booth hardware testing, physical monitor motion checks, GitHub Release, demo video, and Devpost submission remain honestly tracked as **PENDING / UNVERIFIED** in [COMPETITION-PACKAGE.md](COMPETITION-PACKAGE.md).
 
 ---
 
@@ -20,14 +20,15 @@ Fly as **Linn** (celestial Seraph Bearer, strictly non-demonic, single 5-mesh sk
 
 ---
 
-## Quick Start (Single-File Offline HTML)
+## Quick Start (Live Demo or Single-File Offline HTML)
 
-1. Open [AETHERBOUND.html](AETHERBOUND.html) (`11,214,310` bytes) directly in **Google Chrome** or **Microsoft Edge** via `file://` (double-click the file or drag it into a browser tab).
-2. **Zero server, zero install, zero login, zero runtime network calls:** Three.js `0.187.0`, 4 Blender 4.2.9 LTS GLB packs (`32` sculpted VFX/evolution meshes + rigged character/sanctum masters), 12 WOFF2 font subsets, and 60 procedurally synthesized 24 kHz audio clips are bundled inside the single HTML file.
+- **Play online in browser (no login, zero external runtime requests):** Open https://roxy4798.github.io/aetherbound/ in **Google Chrome** or **Microsoft Edge** (serves the exact byte-identical `11,214,310`-byte `AETHERBOUND.html` compressed to `8.37 MB` gzip over HTTPS).
+1. **Or play 100% offline:** Open [AETHERBOUND.html](AETHERBOUND.html) (`11,214,310` bytes) directly in **Google Chrome** or **Microsoft Edge** via `file://` (double-click the file or drag it into a browser tab).
+2. **Zero server, zero install, zero login, zero third-party network calls:** Three.js `0.187.0`, 4 Blender 4.2.9 LTS GLB packs (`32` sculpted VFX/evolution meshes + rigged character/sanctum masters), 12 WOFF2 font subsets, and 60 procedurally synthesized 24 kHz audio clips are bundled inside the single HTML file.
 3. Press **F11** for fullscreen booth display.
 4. On the live 3D title menu, optionally choose **Sky Route** (`Dawn`, `Tempest`, or `Solstice`), **Loadout** (`Vanguard`, `Tempest`, or `Eclipse`), and **Controls** (`Booth 3-Btn` or `Standard`), then click **Take Flight** (or press **Enter**).
 
-> **Honest Startup & Hardware Note:** On Windows / RTX 4050 Laptop (ANGLE D3D11, Chromium shader disk cache disabled), cold empty-profile first Start takes `4.19–5.37 s` (`clickToHud`) to pre-compile combat shaders and shadow PSOs; warm Start takes **`2.2–2.8 ms`** (`10.7–13.1 ms` to two post-HUD rAFs). Weaker non-RTX / integrated-GPU laptops remain UNVERIFIED until tested.
+> **Honest Startup & Hardware Note:** Offline `file://` on Windows / RTX 4050 Laptop (ANGLE D3D11, Chromium shader disk cache disabled), cold empty-profile first Start takes `4.19–5.37 s` (`clickToHud`) to pre-compile combat shaders and shadow PSOs; warm Start takes **`2.2–2.8 ms`** (`10.7–13.1 ms` to two post-HUD rAFs). Over live HTTPS (`https://roxy4798.github.io/aetherbound/`, incognito Chrome/Edge), initial page download of the `8.37 MB` gzipped bundle takes `~4.7–7.8 s` depending on network bandwidth, menu renders `~85–130 ms` later, and `Take Flight` starts in **`55–160 ms`** once warmed (`1.37–2.13 s` if clicked immediately before background warmup finishes). Weaker non-RTX / integrated-GPU laptops remain UNVERIFIED until tested.
 
 ---
 

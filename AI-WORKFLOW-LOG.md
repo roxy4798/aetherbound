@@ -1,5 +1,14 @@
 # AETHERBOUND — Audit dan roadmap Junie
 
+## 19 Desember 2026 · Antigravity · Gate 4 Disetujui: Demo Juri GitHub Pages `https://roxy4798.github.io/aetherbound/`
+
+Atas persetujuan eksplisit pemilik untuk Gate 4 (deploy demo juri GitHub Pages saja; **zero** Release/tag, video, Devpost submit, atau biaya; `AETHERBOUND.html` tidak diubah: `11.214.310` byte SHA-256 `6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf`):
+
+1. Menambahkan `.github/workflows/pages.yml` pada `C:\AETHERBOUND-public-export` (`push main` + `workflow_dispatch`; `contents: read`, `pages: write`, `id-token: write`; `checkout@v4`, `configure-pages@v5`, `upload-pages-artifact@v3`, `deploy-pages@v4`; menyalin `AETHERBOUND.html` → `_site/index.html` saja tanpa duplikat blob `11 MB` di Git), mengaktifkan Pages `build_type: workflow`, dan mendorong commit `249316b37172e4e4aa8197f8769f6fbb57eddbf4` dengan identitas noreply pemilik.
+2. Workflow deploy `https://github.com/roxy4798/aetherbound/actions/runs/50459346998` lulus (`conclusion: success`). Verifikasi HTTPS `https://roxy4798.github.io/aetherbound/`: `HTTP 200`, `text/html; charset=utf-8`, wire gzip Fastly `8.374.369` byte (`7,99 MiB`), bodi terdekompresi `11.214.310` byte / SHA-256 `6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf` (`matchesCanonicalBytes: true`, tanpa modifikasi HTML oleh Pages).
+3. Verifikasi penyamaran tanpa login Chrome `159` & Edge `159` (tanpa rekaman, tanpa injeksi skrip): menu 3D, 3 selektor, `Take Flight` (`warmed: true`, `progs: 86`, `HP 100 / skor 0`), serangan, `Esc → Restart`, dan `Esc → Home` (`particles: 0`, `evo: 0`, `atomic: false`) lulus; `0` permintaan host eksternal, `0` JS `pageerror` (satu probe bawaan browser `https://roxy4798.github.io/favicon.ico` → `404` dicatat jujur karena HTML kanonis dijaga utuh). Waktu HTTPS penyamaran (RTX 4050, unduh gzip `8,37 MB`): Chrome dingin menu `5.401 ms`, Start hangat `160 ms`, instan `1.896 ms` (reload hangat instan `2.130 ms`, ulang menu `68 ms`); Edge dingin menu `7.994 ms`, Start hangat `100 ms`, instan `1.461 ms` (reload hangat instan `1.370 ms`, ulang menu `55 ms`).
+4. Menyetel About `homepage` pada `roxy4798/aetherbound` ke `https://roxy4798.github.io/aetherbound/`, menyelaraskan dokumen di kedua repo, memperbarui `EXPORT-MANIFEST.json` & `SHA256SUMS.txt` (`225` berkas), dan memverifikasi redeploy Pages pascapush dokumen.
+
 ## 19 Desember 2026 · Antigravity · Gate 3 Disetujui: Pembuatan & Push Repo Publik `https://github.com/roxy4798/aetherbound`
 
 Atas persetujuan eksplisit pemilik untuk Gate 3 (hanya pembuatan repo publik & push ekspor bersih; **zero** Website, GitHub Pages, Release/tag, video, Devpost, atau biaya):

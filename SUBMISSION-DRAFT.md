@@ -1,7 +1,7 @@
 # AETHERBOUND: Infernal Ascension — Local Submission Draft
 
-> **STATUS: LOCAL PREPARATION DRAFT ONLY.**
-> Not deployed, not published, not pushed, not submitted, and no Muse handoff has been initiated. Every number below comes strictly from verified local offline test runs on the hardware specified; zero numbers are estimated or invented.
+> **STATUS: SUBMISSION PREPARATION DRAFT (GATES 3 & 4 COMPLETE; RELEASE, VIDEO & DEVPOST NOT YET SUBMITTED).**
+> Public repository: https://github.com/roxy4798/aetherbound (`Apache-2.0` detected). Live judge demo (GitHub Pages): https://roxy4798.github.io/aetherbound/ (verified HTTPS `200`, byte-identical to canonical `AETHERBOUND.html`). GitHub Release `v1.0.0-submission`, `<3 min` demo video, Devpost submission, and Muse handoff have NOT been executed. Every number below comes strictly from verified test runs on the hardware specified; zero numbers are estimated or invented.
 
 ---
 
@@ -106,7 +106,7 @@ The following items are **STILL PENDING / UNVERIFIED** and must not be claimed a
 2. **Human audio listening:** Direct listening by human ears on booth speakers and headphones across title, stacked combat, Klatt demon voices, ultimates, and Atomic Finale.
 3. **Weaker booth hardware verification:** Live runs on non-RTX-4050 / integrated-GPU laptops to verify cold start, adaptive quality drop, and frame pacing.
 4. **Physical monitor motion/ghosting check:** Direct visual inspection on physical display hardware.
-5. **Public demo URL / judge-accessible build:** Intentionally unhosted pending owner authorization.
+5. **Public demo URL / judge-accessible build:** **LIVE (Gate 4 verified 2026-12-19):** https://roxy4798.github.io/aetherbound/ (GitHub Pages Actions deploy `50459346998`, HTTP `200`, served body `11,214,310` bytes / SHA-256 `6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf` exact match, `8,374,369` gzip wire bytes, `0` external host requests, `0` JS `pageerror`s in incognito Chrome `159` & Edge `159`; benign browser `/favicon.ico` `404` probe on user-site root documented honestly). Offline GitHub Release `v1.0.0-submission` asset download remains **PENDING** owner approval (Gate 3B).
 6. **Public `<3 min` gameplay video:** Intentionally unrecorded per owner no-recording hold; storyboard is prepared in [COMPETITION-PACKAGE.md](COMPETITION-PACKAGE.md).
 7. **Official contest rules & JetBrains-tool eligibility check:** Final re-check against live Cloud9 × JetBrains Devpost rules before deadline (WebStorm IDE usage is not claimed; Junie commits are verified locally).
-8. **Git commit history metadata check:** Existing local Git commits contain a non-noreply author email in commit headers (zero emails appear in tracked files or `AETHERBOUND.html`); owner should decide whether to keep or rewrite local Git author metadata before any future public push.
+8. **Git commit history metadata check:** **RESOLVED VIA OPTION 2 CLEAN EXPORT (Gate 3):** Public repository https://github.com/roxy4798/aetherbound was published from `C:\AETHERBOUND-public-export` using owner's GitHub noreply email (`178382217+roxy4798@users.noreply.github.com`, zero personal email exposed), while `C:\AETHERBOUND` remains untouched locally (`0` remotes).
