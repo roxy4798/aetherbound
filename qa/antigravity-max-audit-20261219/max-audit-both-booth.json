@@ -1,0 +1,120 @@
+{
+  "sha": "b82b4aab2bd5ee03e7ceffe702e5c2ec595c4ef10546c4ca7a873e4d0a29c7cb",
+  "timestamp": "2026-12-19T05:29:03.353Z",
+  "results": {
+    "chrome": {
+      "booth": {
+        "channel": "chrome",
+        "sha": "b82b4aab2bd5ee03e7ceffe702e5c2ec595c4ef10546c4ca7a873e4d0a29c7cb",
+        "rounds": 2,
+        "pageErrors": [],
+        "externalReqs": [],
+        "runs": [
+          {
+            "round": 1,
+            "realSec": 68.39,
+            "simSec": 65.72,
+            "mode": "result",
+            "end": "Defeat",
+            "hp": 0,
+            "bossHp": 10773.820999999969,
+            "score": 61257,
+            "combos": 25,
+            "parries": 0,
+            "ults": 1,
+            "heapMB": 73.1,
+            "resources": {
+              "geometries": 256,
+              "textures": 49
+            },
+            "frames": 10858,
+            "p50": 6.1,
+            "p95": 6.2,
+            "p99": 6.2,
+            "max": 284.9,
+            "over33": 7
+          },
+          {
+            "round": 2,
+            "realSec": 48.19,
+            "simSec": 46.63,
+            "mode": "result",
+            "end": "Defeat",
+            "hp": 0,
+            "bossHp": 13762.00909999996,
+            "score": 39597,
+            "combos": 21,
+            "parries": 0,
+            "ults": 1,
+            "heapMB": 73.1,
+            "resources": {
+              "geometries": 256,
+              "textures": 49
+            },
+            "frames": 7902,
+            "p50": 6.1,
+            "p95": 6.2,
+            "p99": 6.2,
+            "max": 36.4,
+            "over33": 1
+          }
+        ],
+        "defects": [],
+        "postReset": {
+          "hp": 100,
+          "score": 0,
+          "phase": 0,
+          "atomic": false,
+          "evoLinn": 0,
+          "evoVesper": 0,
+          "particles": 0
+        }
+      }
+    },
+    "msedge": {
+      "booth": {
+        "channel": "msedge",
+        "sha": "b82b4aab2bd5ee03e7ceffe702e5c2ec595c4ef10546c4ca7a873e4d0a29c7cb",
+        "rounds": 1,
+        "pageErrors": [],
+        "externalReqs": [],
+        "runs": [
+          {
+            "round": 1,
+            "realSec": 63.52,
+            "simSec": 61.26,
+            "mode": "result",
+            "end": "Defeat",
+            "hp": 0,
+            "bossHp": 11242.948499999953,
+            "score": 55943,
+            "combos": 25,
+            "parries": 0,
+            "ults": 1,
+            "heapMB": 73.1,
+            "resources": {
+              "geometries": 258,
+              "textures": 49
+            },
+            "frames": 10182,
+            "p50": 6.1,
+            "p95": 6.2,
+            "p99": 6.2,
+            "max": 242.4,
+            "over33": 7
+          }
+        ],
+        "defects": [],
+        "postReset": {
+          "hp": 100,
+          "score": 0,
+          "phase": 0,
+          "atomic": false,
+          "evoLinn": 0,
+          "evoVesper": 0,
+          "particles": 0
+        }
+      }
+    }
+  }
+}

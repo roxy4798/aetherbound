@@ -1,0 +1,113 @@
+{
+  "sha": "6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf",
+  "chrome": {
+    "channel": "chrome",
+    "sha": "6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf",
+    "findings": {
+      "modalA11y": {
+        "role": "dialog",
+        "ariaModal": "true",
+        "ariaLabelledby": "heading",
+        "activeInsideModal": true,
+        "activeId": "ctrlOpt",
+        "escapedModal": false,
+        "restoredId": "settings"
+      },
+      "boothCounterAndPrompts": {
+        "cueBefore": "E · DIVINE COUNTER!",
+        "chips": "AEGIS WARD · USE E OR NOVA",
+        "tapped": {
+          "frost": false,
+          "blade": true,
+          "storm": false,
+          "void": false
+        }
+      },
+      "midDuelCtrlSwitch": {
+        "keyAfterStd": "Q",
+        "keyAfterBooth": "E/MMB"
+      },
+      "touchFire": {
+        "fireOnTouchDown": true,
+        "fireAfterTouchUp": false
+      },
+      "inputSpam": {
+        "stuckKeys": [],
+        "nanFields": []
+      },
+      "blurInEnding": "ending",
+      "aliasEnterSubmit": {
+        "disabled": true,
+        "text": "Saved"
+      },
+      "quotaExceededSave": {
+        "btn": "Retry save",
+        "sub": "Storage unavailable · score not saved",
+        "disabled": false
+      },
+      "recordsConfirm": {
+        "keptOnCancel": true,
+        "clearedOnAccept": true
+      },
+      "hudOverlaps": []
+    },
+    "defects": [],
+    "pageErrors": [],
+    "externalReqs": []
+  },
+  "msedge": {
+    "channel": "msedge",
+    "sha": "6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf",
+    "findings": {
+      "modalA11y": {
+        "role": "dialog",
+        "ariaModal": "true",
+        "ariaLabelledby": "heading",
+        "activeInsideModal": true,
+        "activeId": "ctrlOpt",
+        "escapedModal": false,
+        "restoredId": "settings"
+      },
+      "boothCounterAndPrompts": {
+        "cueBefore": "E · DIVINE COUNTER!",
+        "chips": "AEGIS WARD · USE E OR NOVA",
+        "tapped": {
+          "frost": false,
+          "blade": true,
+          "storm": false,
+          "void": false
+        }
+      },
+      "midDuelCtrlSwitch": {
+        "keyAfterStd": "Q",
+        "keyAfterBooth": "E/MMB"
+      },
+      "touchFire": {
+        "fireOnTouchDown": true,
+        "fireAfterTouchUp": false
+      },
+      "inputSpam": {
+        "stuckKeys": [],
+        "nanFields": []
+      },
+      "blurInEnding": "ending",
+      "aliasEnterSubmit": {
+        "disabled": true,
+        "text": "Saved"
+      },
+      "quotaExceededSave": {
+        "btn": "Retry save",
+        "sub": "Storage unavailable · score not saved",
+        "disabled": false
+      },
+      "recordsConfirm": {
+        "keptOnCancel": true,
+        "clearedOnAccept": true
+      },
+      "hudOverlaps": []
+    },
+    "defects": [],
+    "pageErrors": [],
+    "externalReqs": []
+  }
+}

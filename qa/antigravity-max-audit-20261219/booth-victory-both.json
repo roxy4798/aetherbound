@@ -1,0 +1,98 @@
+{
+  "sha": "6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf",
+  "timestamp": "2026-12-19T06:11:18.896Z",
+  "chrome": {
+    "channel": "chrome",
+    "sha": "6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf",
+    "realSec": 100.93,
+    "simSec": 94.15,
+    "end": "Victory",
+    "hp": 49,
+    "score": 157010,
+    "combos": 52,
+    "parries": 5,
+    "ultimates": 2,
+    "atomicSeen": true,
+    "heapMB": 92.9,
+    "frames": 16033,
+    "p50": 6.1,
+    "p95": 6.2,
+    "p99": 12.1,
+    "max": 297.1,
+    "over33": 11,
+    "reset": {
+      "hp": 100,
+      "score": 0,
+      "phase": 0,
+      "atomic": false,
+      "evoLinn": 0,
+      "evoVesper": 0
+    },
+    "milestones": [
+      {
+        "phase": 0,
+        "simSec": 0.07,
+        "realSec": 0.01
+      },
+      {
+        "phase": 1,
+        "simSec": 32.79,
+        "realSec": 33.98
+      },
+      {
+        "phase": 2,
+        "simSec": 67.63,
+        "realSec": 68.97
+      }
+    ],
+    "errors": [],
+    "requests": []
+  },
+  "msedge": {
+    "channel": "msedge",
+    "sha": "6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf",
+    "realSec": 113.74,
+    "simSec": 107.38,
+    "end": "Victory",
+    "hp": 69,
+    "score": 158342,
+    "combos": 52,
+    "parries": 4,
+    "ultimates": 2,
+    "atomicSeen": true,
+    "heapMB": 73.1,
+    "frames": 18263,
+    "p50": 6.1,
+    "p95": 6.2,
+    "p99": 12.1,
+    "max": 260.6,
+    "over33": 8,
+    "reset": {
+      "hp": 100,
+      "score": 0,
+      "phase": 0,
+      "atomic": false,
+      "evoLinn": 0,
+      "evoVesper": 0
+    },
+    "milestones": [
+      {
+        "phase": 0,
+        "simSec": 0.07,
+        "realSec": 0
+      },
+      {
+        "phase": 1,
+        "simSec": 39.09,
+        "realSec": 39.85
+      },
+      {
+        "phase": 2,
+        "simSec": 76.53,
+        "realSec": 77.35
+      }
+    ],
+    "errors": [],
+    "requests": []
+  }
+}

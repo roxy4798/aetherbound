@@ -1,0 +1,153 @@
+{
+  "hash": "922dd8e20e706f2c166c0f98710d0323c98c35b4fa0c95a72f81e8c03eecc4eb",
+  "browser": "159.0.8154.59",
+  "offline": true,
+  "stagedFinalBlow": true,
+  "cycles": [
+    {
+      "active": {
+        "mode": "play",
+        "rift": true,
+        "answers": false,
+        "facets": 16,
+        "plasma": true,
+        "nuclear": 15,
+        "casts": 0,
+        "clash": false,
+        "tide": false,
+        "sparks": 96,
+        "starfire": 1,
+        "arsenal": 20,
+        "particles": 96,
+        "popups": 3
+      },
+      "title": {
+        "mode": "title",
+        "rift": false,
+        "answers": false,
+        "facets": 0,
+        "plasma": false,
+        "nuclear": 0,
+        "casts": 0,
+        "clash": false,
+        "tide": false,
+        "sparks": 0,
+        "starfire": 0,
+        "arsenal": 0,
+        "particles": 0,
+        "popups": 0
+      }
+    },
+    {
+      "active": {
+        "mode": "play",
+        "rift": true,
+        "answers": false,
+        "facets": 16,
+        "plasma": true,
+        "nuclear": 13,
+        "casts": 0,
+        "clash": false,
+        "tide": false,
+        "sparks": 39,
+        "starfire": 1,
+        "arsenal": 17,
+        "particles": 39,
+        "popups": 2
+      },
+      "title": {
+        "mode": "title",
+        "rift": false,
+        "answers": false,
+        "facets": 0,
+        "plasma": false,
+        "nuclear": 0,
+        "casts": 0,
+        "clash": false,
+        "tide": false,
+        "sparks": 0,
+        "starfire": 0,
+        "arsenal": 0,
+        "particles": 0,
+        "popups": 0
+      }
+    },
+    {
+      "active": {
+        "mode": "play",
+        "rift": true,
+        "answers": false,
+        "facets": 16,
+        "plasma": true,
+        "nuclear": 13,
+        "casts": 0,
+        "clash": false,
+        "tide": false,
+        "sparks": 39,
+        "starfire": 1,
+        "arsenal": 17,
+        "particles": 39,
+        "popups": 2
+      },
+      "title": {
+        "mode": "title",
+        "rift": false,
+        "answers": false,
+        "facets": 0,
+        "plasma": false,
+        "nuclear": 0,
+        "casts": 0,
+        "clash": false,
+        "tide": false,
+        "sparks": 0,
+        "starfire": 0,
+        "arsenal": 0,
+        "particles": 0,
+        "popups": 0
+      }
+    }
+  ],
+  "victory": {
+    "end": "Victory",
+    "effects": {
+      "mode": "result",
+      "rift": false,
+      "answers": true,
+      "facets": 60,
+      "plasma": false,
+      "nuclear": 0,
+      "casts": 0,
+      "clash": false,
+      "tide": false,
+      "sparks": 0,
+      "starfire": 0,
+      "arsenal": 0,
+      "particles": 0,
+      "popups": 0
+    }
+  },
+  "retry": {
+    "hp": 100,
+    "score": 0,
+    "phase": 0,
+    "effects": {
+      "mode": "play",
+      "rift": false,
+      "answers": false,
+      "facets": 16,
+      "plasma": false,
+      "nuclear": 0,
+      "casts": 0,
+      "clash": false,
+      "tide": false,
+      "sparks": 0,
+      "starfire": 0,
+      "arsenal": 0,
+      "particles": 0,
+      "popups": 0
+    }
+  },
+  "errors": [],
+  "requests": [],
+  "failures": []
+}

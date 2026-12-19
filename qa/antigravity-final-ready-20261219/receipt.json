@@ -1,0 +1,31 @@
+{
+  "hash": "922dd8e20e706f2c166c0f98710d0323c98c35b4fa0c95a72f81e8c03eecc4eb",
+  "browser": "159.0.8154.59",
+  "offline": true,
+  "instrumented": true,
+  "cold": {
+    "click": {
+      "live": false
+    },
+    "start": {
+      "combatWarmed": true,
+      "shaders": 0,
+      "textures": 0,
+      "inFlight": false
+    }
+  },
+  "warm": {
+    "click": {
+      "live": true
+    },
+    "start": {
+      "combatWarmed": true,
+      "shaders": 0,
+      "textures": 0,
+      "inFlight": false
+    }
+  },
+  "errors": [],
+  "requests": [],
+  "failures": []
+}

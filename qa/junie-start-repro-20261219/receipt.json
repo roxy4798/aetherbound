@@ -1,0 +1,33 @@
+{
+  "hash": "cc6a90c37453dc8a0234c6e0bdadf8b326b810f7a6cb6da033b02f5f68f7ad8e",
+  "browser": "159.0.8154.59",
+  "offline": true,
+  "instrumented": true,
+  "cold": {
+    "click": {
+      "live": false
+    },
+    "start": {
+      "combatWarmed": false,
+      "shaders": 114,
+      "textures": 36,
+      "inFlight": false
+    }
+  },
+  "warm": {
+    "click": {
+      "live": true
+    },
+    "start": {
+      "combatWarmed": true,
+      "shaders": 0,
+      "textures": 0,
+      "inFlight": false
+    }
+  },
+  "errors": [],
+  "requests": [],
+  "failures": [
+    "Cold Start entered play before the queued warmup finished"
+  ]
+}

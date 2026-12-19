@@ -1,0 +1,60 @@
+AETHERBOUND: Infernal Ascension
+Copyright 2026 Raka Irsan Pratama
+
+Original source code, Blender scene scripts, 3D model assets, procedural
+audio synthesis scripts, textures, shaders, and documentation in this
+repository are licensed under the Apache License, Version 2.0 (see LICENSE).
+
+======================================================================
+THIRD-PARTY COMPONENTS BUNDLED IN AETHERBOUND.html
+======================================================================
+
+1. Three.js 0.187.0 (three.core.js, three.module.js, BufferGeometryUtils.js,
+   SkeletonUtils.js, GLTFLoader.js)
+   Copyright (c) 2010-2026 three.js authors
+   License: MIT License (full text included in node_modules/three/LICENSE
+   and embedded in AETHERBOUND.html).
+
+2. Embedded Web Fonts (12 local WOFF2 subsets in fonts/)
+   Separately licensed under the SIL Open Font License, Version 1.1.
+   These font files remain strictly under SIL OFL 1.1 and are NOT
+   relicensed under Apache-2.0; per SIL OFL 1.1 Condition 1, they may
+   not be sold by themselves. Full copyright notices and verbatim
+   SIL OFL 1.1 license text are provided in fonts/LICENSES.txt and
+   embedded inside AETHERBOUND.html:
+   - Cinzel (weights 500, 700, 800):
+     Copyright (c) 2012 Natanael Gama (NDISCOVER)
+   - Cormorant Garamond (weights 500, 600, 500 italic):
+     Copyright (c) 2015 Christian Thalmann (Catharsis Fonts)
+   - Manrope (weights 400, 600, 700, 800):
+     Copyright (c) 2018 Mikhail Sharanda
+   - Space Grotesk (weights 500, 700):
+     Copyright (c) 2018 Florian Karsten
+
+======================================================================
+DEVELOPMENT / BUILD TOOLS (NOT BUNDLED IN AETHERBOUND.html)
+======================================================================
+
+- Playwright Core 1.66.0 (devDependency in package-lock.json): Apache-2.0.
+- Blender 4.2.9 LTS (optional local portable tool, gitignored): GPL-3.0;
+  authored .blend/.glb/texture outputs remain original work of their author.
+- NumPy and SciPy (used locally by audio/render.py to synthesize original
+  procedural audio clips in audio/bank.json): BSD-3-Clause.
+
+======================================================================
+READ-ONLY ADAPTED ALGORITHMIC / SHADER / DSP REFERENCES
+======================================================================
+
+No third-party source files were copied verbatim from these repositories,
+and zero LYGIA code is used anywhere in this repository. Mathematical and
+architectural principles were studied read-only and re-implemented in
+original project code, with full audit details in AI-SKILLS-REGISTRY.md:
+- pmndrs/postprocessing (Zlib License): aspect-corrected shockwave
+  refraction math adapted in src/post.js.
+- guestdaniel/tdklatt (MIT License): Klatt cascade+parallel vocal-tract
+  synthesis architecture adapted in audio/render.py.
+- iamtechartist/spell-vfx-pack, neungkl/fire-simulation, achrefelouafi,
+  pmndrs/meshline, majidmanzarpour/threejs-game-skills, MengTo/Skills,
+  MasatoMakino/threejs-shader-materials, EL4CTEO/blender-skills (MIT).
+- JuliusBrussee/caveman (Apache-2.0): referenced only in .junie/guidelines.md
+  communication guidelines; no upstream code or scripts installed.

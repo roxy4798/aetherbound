@@ -1,0 +1,87 @@
+{
+  "htmlSHA256": "922dd8e20e706f2c166c0f98710d0323c98c35b4fa0c95a72f81e8c03eecc4eb",
+  "viewport": "1440x900",
+  "offline": true,
+  "errors": [],
+  "externalRequests": 0,
+  "perf": {
+    "samples": 886,
+    "p50": 6.1,
+    "p95": 6.2,
+    "p99": 6.2,
+    "max": 66.7,
+    "over33": 1
+  },
+  "stages": {
+    "01-destabilize": {
+      "time": 0.3,
+      "light": 73.1,
+      "debris": 0,
+      "embers": 140,
+      "blastWind": -0.202,
+      "skipReady": false,
+      "luma": {
+        "mean": 0.473,
+        "std": 0.251,
+        "whiteShare": 0.011
+      }
+    },
+    "02-ignition": {
+      "time": 0.609,
+      "light": 220.2,
+      "debris": 96,
+      "embers": 140,
+      "blastWind": 0,
+      "skipReady": false,
+      "luma": {
+        "mean": 0.826,
+        "std": 0.141,
+        "whiteShare": 0.06
+      }
+    },
+    "03-shockwave": {
+      "time": 1.154,
+      "light": 78.4,
+      "debris": 96,
+      "embers": 140,
+      "blastWind": 0.843,
+      "skipReady": false,
+      "luma": {
+        "mean": 0.657,
+        "std": 0.202,
+        "whiteShare": 0.014
+      }
+    },
+    "04-mushroom": {
+      "time": 2.554,
+      "light": 36.5,
+      "debris": 96,
+      "embers": 140,
+      "blastWind": 0.374,
+      "skipReady": true,
+      "luma": {
+        "mean": 0.498,
+        "std": 0.201,
+        "whiteShare": 0.003
+      }
+    },
+    "05-aftermath": {
+      "time": 4.354,
+      "light": 14.3,
+      "debris": 96,
+      "embers": 140,
+      "blastWind": 0.132,
+      "skipReady": true,
+      "luma": {
+        "mean": 0.414,
+        "std": 0.178,
+        "whiteShare": 0.002
+      }
+    }
+  },
+  "adaptiveLowTier": {
+    "debris": 48,
+    "embers": 70
+  },
+  "resetCyclesPassed": 5
+}

@@ -1,0 +1,11 @@
+{
+  "htmlSHA256": "5d3076f3197334b70a6012e94fd77aa615804e45387308201d13d39d7f0893d2",
+  "imageSHA256": "9f205a6d93d1952ca613afbc0fd013c67af8f1354d6ba3ba73aef252fa52ceaa",
+  "viewport": "1920x1080",
+  "method": "Offline rendered cinematic frame; DOM captions and controls hidden for the still. The loading screen is a still, not live 3D.",
+  "shot": "sanctuary",
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4050 Laptop GPU (0x000028E1) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "antialiasSamples": 4,
+  "errors": [],
+  "requests": []
+}

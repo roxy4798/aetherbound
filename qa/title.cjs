@@ -1,0 +1,16 @@
+const {chromium}=require('playwright-core')
+;(async()=>{const b=await chromium.launch({channel:'chrome'});try{
+ const p=await b.newPage({offline:true,viewport:{width:1280,height:800}})
+ p.on('pageerror',console.error);p.on('console',m=>console.log(m.text().slice(0,450)))
+ await p.goto(require('url').pathToFileURL(process.cwd()+'/AETHERBOUND.html').href)
+ await p.waitForFunction(()=>window.readTrial?.().calls>0,null,{timeout:12000})
+ await p.waitForTimeout(1350)
+ const snap=async n=>p.screenshot({path:'qa/'+n+'.jpg',quality:92})
+ if(process.env.BARE)await p.locator('#veil').evaluate(o=>o.hidden=true)
+ await snap('title')
+ if(process.env.BARE)return
+ await p.click('#settings');await p.waitForTimeout(400);await snap('options')
+ await p.click('#resume');await p.setViewportSize({width:856,height:600});await p.waitForTimeout(850);await snap('compact')
+ await p.click('#start');await p.waitForTimeout(1650);await snap('opening')
+ await p.keyboard.press('Escape');await p.waitForTimeout(450);await snap('paused')
+}finally{await b.close()}})()

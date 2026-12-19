@@ -1,0 +1,32 @@
+// Exercise an ordinary offline loss and button restart without changing the simulation.
+const fs=require('fs'), assert=require('assert/strict'), {chromium}=require('playwright-core')
+const file='AETHERBOUND.html',hash=()=>require('crypto').createHash('sha256').update(fs.readFileSync(file)).digest('hex')
+;(async()=>{
+ const browser=await chromium.launch({channel:'chrome'}),sha=hash(),errors=[],dir=(process.env.AETHER_QA_DIR||'qa/polish/final')+'/defeat/'
+ fs.mkdirSync(dir,{recursive:true})
+ try {
+  const p=await browser.newPage({offline:true,viewport:{width:1280,height:720}})
+  p.on('request',r=>{if(/^https?:/.test(r.url()))errors.push(r.url())})
+  p.on('pageerror',e=>errors.push(e.message))
+  await p.addInitScript(()=>sessionStorage.setItem('aetherbound-v7-opening','seen'))
+  await p.goto(require('url').pathToFileURL(require('path').resolve(file)).href)
+  await p.locator('#start').click()
+  const start=Date.now()
+  await p.waitForFunction(()=>window.readTrial?.().mode==='result',null,{timeout:165000})
+  const seconds=(Date.now()-start)/1000,outcome=await p.evaluate(()=>readTrial())
+  assert.equal(outcome.end,'Defeat')
+  await p.waitForTimeout(1200)
+  await p.screenshot({path:dir+'loss.png'})
+  await p.locator('#retry').click()
+  await p.waitForFunction(()=>readTrial().mode==='play')
+  await p.waitForTimeout(360)
+  const next=await p.evaluate(()=>readTrial())
+  assert.equal(next.hp,100);assert.equal(next.score,0);assert.equal(next.phase,0)
+  assert.equal(next.shots.length,0);assert.equal(next.comboLog.length,0)
+  assert(!next.shield&&!next.held&&!next.clash&&!next.end&&!next.quickLinks)
+  await p.screenshot({path:dir+'reset.png'})
+  assert.equal(sha,hash());assert.deepEqual(errors,[])
+  fs.writeFileSync(dir+'receipt.json',JSON.stringify({sha,seconds,outcome,next,errors},null,2))
+  console.log(seconds,outcome.end,next.hp,next.score)
+ }finally{await browser.close()}
+})()

@@ -1,0 +1,150 @@
+{
+  "hash": "922dd8e20e706f2c166c0f98710d0323c98c35b4fa0c95a72f81e8c03eecc4eb",
+  "offline": true,
+  "unrecorded": true,
+  "extendedHomeCleanup": {
+    "activeState": {
+      "mode": "play",
+      "horizon": true,
+      "chargeLight": 5.5,
+      "linnEvo": 0.9160261635928874,
+      "vesperEvo": 0.7149640596006842,
+      "seraphVis": true,
+      "demonVis": true,
+      "rift": true,
+      "clash": true,
+      "tide": false,
+      "topEvo": "true",
+      "vitEvo": "true",
+      "materials": 5,
+      "bankTotal": 60,
+      "audioState": "running"
+    },
+    "afterHome": {
+      "mode": "title",
+      "horizon": false,
+      "chargeLight": 0,
+      "linnEvo": 0,
+      "vesperEvo": 0,
+      "seraphVis": false,
+      "demonVis": false,
+      "rift": false,
+      "clash": false,
+      "tide": false,
+      "topEvo": "false",
+      "vitEvo": "false",
+      "materials": 5,
+      "bankTotal": 60,
+      "audioState": "running"
+    }
+  },
+  "adaptiveQuality": {
+    "initial": [
+      ".92",
+      4
+    ],
+    "recovered": [
+      ".92",
+      4
+    ],
+    "sustained": [
+      ".72",
+      0
+    ],
+    "manual": [
+      ".92",
+      4
+    ]
+  },
+  "voices": [
+    [
+      "gullet",
+      true,
+      0.95
+    ],
+    [
+      "cry",
+      true,
+      1.12
+    ],
+    [
+      "hollow",
+      true,
+      1.75
+    ],
+    [
+      "answer",
+      true,
+      1.42
+    ],
+    [
+      "bellows",
+      true,
+      1.62
+    ],
+    [
+      "roar",
+      true,
+      2.35
+    ],
+    [
+      "infernum",
+      true,
+      2.85
+    ],
+    [
+      "vesperHurt",
+      true,
+      0.84
+    ],
+    [
+      "vesperUltCharge",
+      true,
+      1.58
+    ],
+    [
+      "vesperDefeat",
+      true,
+      2.25
+    ]
+  ],
+  "movesCheck": {
+    "fired": 3,
+    "ultimates": 1,
+    "beamOrAsc": true,
+    "materials": 5,
+    "linnEvo": 0.9924503192395554,
+    "vesperEvo": 0.9839816445713628
+  },
+  "booth3BtnDuel": {
+    "wallSec": 102.9,
+    "simSec": 97.36,
+    "end": "Victory",
+    "hp": 80,
+    "score": 161836,
+    "combos": 54,
+    "ultimates": 2,
+    "parries": 7,
+    "controls": 1,
+    "heapMB": 82,
+    "frameMs": {
+      "samples": 16908,
+      "avg": 6.08,
+      "p50": 6.1,
+      "p95": 6.2,
+      "p99": 6.2,
+      "max": 30.2,
+      "over33": 0
+    }
+  },
+  "nextPlayerReset": {
+    "hp": 100,
+    "score": 0,
+    "phase": 0,
+    "atomicActive": false,
+    "controls": 1,
+    "materials": 5
+  },
+  "errors": [],
+  "requests": []
+}

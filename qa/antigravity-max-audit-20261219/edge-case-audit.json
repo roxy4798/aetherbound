@@ -1,0 +1,106 @@
+{
+  "sha": "6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf",
+  "timestamp": "2026-12-19T06:05:51.535Z",
+  "chrome": {
+    "channel": "chrome",
+    "sha": "6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf",
+    "tests": {
+      "earlyOptions": {
+        "earlyLive": true,
+        "post": {
+          "motion": true,
+          "flashes": true,
+          "soft": true,
+          "scaleVal": "120",
+          "hudFontSize": "calc(19.2 * var(--u))",
+          "qualityVal": ".72",
+          "modalOpen": true
+        },
+        "errs": []
+      },
+      "blockedLocalStorage": {
+        "boardTxt": "Dawn  ·  INFERNAL ASCENSION V7\n\nNo encounters recorded yet",
+        "errs": []
+      },
+      "startSpam": {
+        "coldHp": 100,
+        "coldScore": 0,
+        "warmHp": 100,
+        "warmScore": 0,
+        "errs": []
+      },
+      "escapeDuringEnding": {
+        "modeEarlyEsc": "ending",
+        "modeAfterSkipEsc": "result"
+      },
+      "saveRecord": {
+        "hasScriptTag": false,
+        "savedRaw": "[{\"name\":\"SCRIPTX\",\"score\":123456,\"grade\":\"SS\",\"date\":\"Sat Dec 19 2026\"}]",
+        "savedValid": "[{\"name\":\"RAKA-01\",\"score\":123456,\"grade\":\"SS\",\"date\":\"Sat Dec 19 2026\"}]"
+      },
+      "resizeStorm": {
+        "mode": "play",
+        "hp": 100,
+        "finiteX": true,
+        "finiteY": true
+      },
+      "contextRecovery": {
+        "lostErr": "Graphics interrupted · waiting for WebGL recovery",
+        "lostMode": "pause",
+        "restoredErr": ""
+      }
+    },
+    "defects": []
+  },
+  "msedge": {
+    "channel": "msedge",
+    "sha": "6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf",
+    "tests": {
+      "earlyOptions": {
+        "earlyLive": true,
+        "post": {
+          "motion": true,
+          "flashes": true,
+          "soft": true,
+          "scaleVal": "120",
+          "hudFontSize": "calc(19.2 * var(--u))",
+          "qualityVal": ".72",
+          "modalOpen": true
+        },
+        "errs": []
+      },
+      "blockedLocalStorage": {
+        "boardTxt": "Dawn  ·  INFERNAL ASCENSION V7\n\nNo encounters recorded yet",
+        "errs": []
+      },
+      "startSpam": {
+        "coldHp": 100,
+        "coldScore": 0,
+        "warmHp": 100,
+        "warmScore": 0,
+        "errs": []
+      },
+      "escapeDuringEnding": {
+        "modeEarlyEsc": "ending",
+        "modeAfterSkipEsc": "result"
+      },
+      "saveRecord": {
+        "hasScriptTag": false,
+        "savedRaw": "[{\"name\":\"SCRIPTX\",\"score\":123456,\"grade\":\"SS\",\"date\":\"Sat Dec 19 2026\"}]",
+        "savedValid": "[{\"name\":\"RAKA-01\",\"score\":123456,\"grade\":\"SS\",\"date\":\"Sat Dec 19 2026\"}]"
+      },
+      "resizeStorm": {
+        "mode": "play",
+        "hp": 100,
+        "finiteX": true,
+        "finiteY": true
+      },
+      "contextRecovery": {
+        "lostErr": "Graphics interrupted · waiting for WebGL recovery",
+        "lostMode": "pause",
+        "restoredErr": ""
+      }
+    },
+    "defects": []
+  }
+}

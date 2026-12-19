@@ -1,0 +1,126 @@
+{
+  "sha": "b82b4aab2bd5ee03e7ceffe702e5c2ec595c4ef10546c4ca7a873e4d0a29c7cb",
+  "timestamp": "2026-12-19T05:37:22.690Z",
+  "results": {
+    "chrome": {
+      "restarts": {
+        "channel": "chrome",
+        "sha": "b82b4aab2bd5ee03e7ceffe702e5c2ec595c4ef10546c4ca7a873e4d0a29c7cb",
+        "restarts": 100,
+        "pageErrors": [],
+        "externalReqs": [],
+        "snapshots": [
+          {
+            "i": 1,
+            "geo": 178,
+            "tex": 49,
+            "progs": 86,
+            "particles": 0,
+            "heapMB": 82.4
+          },
+          {
+            "i": 25,
+            "geo": 178,
+            "tex": 49,
+            "progs": 86,
+            "particles": 0,
+            "heapMB": 82.4
+          },
+          {
+            "i": 50,
+            "geo": 178,
+            "tex": 49,
+            "progs": 86,
+            "particles": 0,
+            "heapMB": 82.4
+          },
+          {
+            "i": 75,
+            "geo": 178,
+            "tex": 49,
+            "progs": 86,
+            "particles": 0,
+            "heapMB": 82.4
+          },
+          {
+            "i": 100,
+            "geo": 178,
+            "tex": 49,
+            "progs": 86,
+            "particles": 0,
+            "heapMB": 82.4
+          }
+        ],
+        "frameDeltas": {
+          "samples": 300,
+          "p50": 6.1,
+          "p95": 6.2,
+          "p99": 6.2,
+          "max": 78.8,
+          "over33": 2
+        },
+        "defects": []
+      }
+    },
+    "msedge": {
+      "restarts": {
+        "channel": "msedge",
+        "sha": "b82b4aab2bd5ee03e7ceffe702e5c2ec595c4ef10546c4ca7a873e4d0a29c7cb",
+        "restarts": 100,
+        "pageErrors": [],
+        "externalReqs": [],
+        "snapshots": [
+          {
+            "i": 1,
+            "geo": 178,
+            "tex": 49,
+            "progs": 86,
+            "particles": 0,
+            "heapMB": 98.2
+          },
+          {
+            "i": 25,
+            "geo": 178,
+            "tex": 49,
+            "progs": 86,
+            "particles": 0,
+            "heapMB": 98.2
+          },
+          {
+            "i": 50,
+            "geo": 178,
+            "tex": 49,
+            "progs": 86,
+            "particles": 0,
+            "heapMB": 98.2
+          },
+          {
+            "i": 75,
+            "geo": 178,
+            "tex": 49,
+            "progs": 86,
+            "particles": 0,
+            "heapMB": 98.2
+          },
+          {
+            "i": 100,
+            "geo": 178,
+            "tex": 49,
+            "progs": 86,
+            "particles": 0,
+            "heapMB": 98.2
+          }
+        ],
+        "frameDeltas": {
+          "samples": 300,
+          "p50": 6.1,
+          "p95": 6.2,
+          "p99": 6.2,
+          "max": 36.3,
+          "over33": 1
+        },
+        "defects": []
+      }
+    }
+  }
+}

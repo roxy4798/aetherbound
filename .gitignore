@@ -1,0 +1,23 @@
+node_modules/
+qa/reference.jpg
+qa/temp*
+
+tools/
+blender/_tex/
+
+__pycache__/
+*.blend1
+# Local build preview and intermediate captures. Keep diagnostic receipts.
+/qa/polish/workshop.html
+/qa/polish/unprimed/*
+!/qa/polish/unprimed/perf/
+!/qa/polish/unprimed/media.json
+!/qa/polish/unprimed/normal/
+!/qa/polish/unprimed/record/
+/qa/polish/unprimed/normal/*.webm
+/qa/polish/final/collision/page@*.webm
+# Local iteration captures, duplicate Playwright streams and recorder logs.
+/qa/wings/pass*/
+/qa/wings/native*/
+/qa/wings/**/page@*.webm
+/qa/wings/**/*.log

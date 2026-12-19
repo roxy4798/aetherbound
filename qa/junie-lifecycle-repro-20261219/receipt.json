@@ -1,0 +1,62 @@
+{
+  "hash": "cc6a90c37453dc8a0234c6e0bdadf8b326b810f7a6cb6da033b02f5f68f7ad8e",
+  "browser": "159.0.8154.59",
+  "offline": true,
+  "stagedFinalBlow": true,
+  "active": {
+    "mode": "play",
+    "rift": true,
+    "answers": false,
+    "facets": 16,
+    "plasma": false,
+    "starfire": 0,
+    "arsenal": 6,
+    "particles": 13
+  },
+  "title": {
+    "mode": "title",
+    "rift": true,
+    "answers": false,
+    "facets": 16,
+    "plasma": false,
+    "starfire": 0,
+    "arsenal": 6,
+    "particles": 0
+  },
+  "victory": {
+    "end": "Victory",
+    "effects": {
+      "mode": "result",
+      "rift": false,
+      "answers": true,
+      "facets": 60,
+      "plasma": false,
+      "starfire": 0,
+      "arsenal": 0,
+      "particles": 0
+    }
+  },
+  "retry": {
+    "hp": 100,
+    "score": 0,
+    "phase": 0,
+    "effects": {
+      "mode": "play",
+      "rift": false,
+      "answers": true,
+      "facets": 16,
+      "plasma": false,
+      "starfire": 0,
+      "arsenal": 0,
+      "particles": 0
+    }
+  },
+  "errors": [],
+  "requests": [],
+  "failures": [
+    "Void Rift remains visible after returning to title",
+    "Vesper effect instances remain after returning to title",
+    "Combat effects remain after returning to title",
+    "Victory vista motes remain visible after retry"
+  ]
+}

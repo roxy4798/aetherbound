@@ -1,0 +1,21 @@
+{
+  "name": "aetherbound",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node qa/rules.cjs && node qa/balance.cjs",
+    "playtest": "node qa/bench.cjs 7 full",
+    "record": "node qa/combat.cjs",
+    "gallery": "node qa/portraits.cjs && node qa/preview.cjs && node qa/plates.cjs && node qa/aegis.cjs film && node qa/starfire.cjs old && node qa/starfire.cjs film && node qa/gallery.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "Apache-2.0",
+  "type": "commonjs",
+  "private": true,
+  "devDependencies": {
+    "playwright-core": "1.66.0",
+    "three": "0.187.0"
+  }
+}

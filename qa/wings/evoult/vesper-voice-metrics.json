@@ -1,0 +1,122 @@
+{
+  "gullet": {
+    "dur": 0.95,
+    "peak_dbfs": -2.84,
+    "rms_dbfs": -13.39,
+    "crest_db": 10.55,
+    "centroid_hz": 415.2,
+    "sub_pct": 23.8,
+    "chest_pct": 61.0,
+    "mid_pct": 14.6,
+    "harsh_pct": 0.05,
+    "clipped": 0
+  },
+  "cry": {
+    "dur": 1.12,
+    "peak_dbfs": -1.49,
+    "rms_dbfs": -14.23,
+    "crest_db": 12.74,
+    "centroid_hz": 559.1,
+    "sub_pct": 6.7,
+    "chest_pct": 70.3,
+    "mid_pct": 22.5,
+    "harsh_pct": 0.05,
+    "clipped": 0
+  },
+  "hollow": {
+    "dur": 1.75,
+    "peak_dbfs": -2.82,
+    "rms_dbfs": -14.52,
+    "crest_db": 11.7,
+    "centroid_hz": 401.5,
+    "sub_pct": 34.7,
+    "chest_pct": 46.2,
+    "mid_pct": 18.0,
+    "harsh_pct": 0.02,
+    "clipped": 0
+  },
+  "answer": {
+    "dur": 1.42,
+    "peak_dbfs": -2.84,
+    "rms_dbfs": -14.21,
+    "crest_db": 11.37,
+    "centroid_hz": 427.7,
+    "sub_pct": 8.5,
+    "chest_pct": 75.5,
+    "mid_pct": 15.7,
+    "harsh_pct": 0.03,
+    "clipped": 0
+  },
+  "bellows": {
+    "dur": 1.62,
+    "peak_dbfs": -3.07,
+    "rms_dbfs": -14.45,
+    "crest_db": 11.38,
+    "centroid_hz": 487.4,
+    "sub_pct": 9.2,
+    "chest_pct": 70.9,
+    "mid_pct": 19.3,
+    "harsh_pct": 0.04,
+    "clipped": 0
+  },
+  "roar": {
+    "dur": 2.35,
+    "peak_dbfs": -2.34,
+    "rms_dbfs": -14.62,
+    "crest_db": 12.28,
+    "centroid_hz": 442.9,
+    "sub_pct": 12.6,
+    "chest_pct": 69.0,
+    "mid_pct": 18.0,
+    "harsh_pct": 0.03,
+    "clipped": 0
+  },
+  "infernum": {
+    "dur": 2.85,
+    "peak_dbfs": -2.74,
+    "rms_dbfs": -14.7,
+    "crest_db": 11.96,
+    "centroid_hz": 397.6,
+    "sub_pct": 22.2,
+    "chest_pct": 62.4,
+    "mid_pct": 15.0,
+    "harsh_pct": 0.03,
+    "clipped": 0
+  },
+  "vesperHurt": {
+    "dur": 0.84,
+    "peak_dbfs": -2.68,
+    "rms_dbfs": -14.42,
+    "crest_db": 11.74,
+    "centroid_hz": 472.5,
+    "sub_pct": 10.9,
+    "chest_pct": 71.8,
+    "mid_pct": 16.7,
+    "harsh_pct": 0.05,
+    "clipped": 0
+  },
+  "vesperUltCharge": {
+    "dur": 1.58,
+    "peak_dbfs": -2.89,
+    "rms_dbfs": -17.05,
+    "crest_db": 14.16,
+    "centroid_hz": 512.1,
+    "sub_pct": 24.1,
+    "chest_pct": 51.7,
+    "mid_pct": 21.4,
+    "harsh_pct": 0.06,
+    "clipped": 0
+  },
+  "vesperDefeat": {
+    "dur": 2.25,
+    "peak_dbfs": -2.44,
+    "rms_dbfs": -15.03,
+    "crest_db": 12.59,
+    "centroid_hz": 481.0,
+    "sub_pct": 26.1,
+    "chest_pct": 48.1,
+    "mid_pct": 24.3,
+    "harsh_pct": 0.02,
+    "clipped": 0
+  }
+}

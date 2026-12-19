@@ -1,0 +1,117 @@
+{
+  "approvedCommit": "847b04e74e4b2660eb9dd91d7cc98fb2f1837949",
+  "method": "Fresh Chromium browser per run, offline file://, real clicks, DOM visibility observer, no screenshots/readback/profiler; two rAF callbacks are not a presented-frame measurement.",
+  "gpuCache": "Chromium GPU shader disk cache disabled; external driver cache uncontrolled.",
+  "cpu": "AMD Ryzen 7 7445HS w/ Radeon 740M Graphics     ",
+  "ramBytes": 33567076352,
+  "runs": [
+    {
+      "label": "approved",
+      "hash": "cc6a90c37453dc8a0234c6e0bdadf8b326b810f7a6cb6da033b02f5f68f7ad8e",
+      "browser": "159.0.4402.55",
+      "machine": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+        "hardwareConcurrency": 12,
+        "devicePixelRatio": 1.0000000149011612,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4050 Laptop GPU (0x000028E1) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "cold": {
+        "navigationToClickMs": 746.7,
+        "clickToHudMs": 3520.1,
+        "clickToTwoRafMs": 4667,
+        "trusted": true,
+        "liveAtClick": false
+      },
+      "warm": {
+        "navigationToClickMs": 11094.6,
+        "clickToHudMs": 2.3,
+        "clickToTwoRafMs": 12,
+        "trusted": true,
+        "liveAtClick": true
+      },
+      "errors": [],
+      "requests": []
+    },
+    {
+      "label": "candidate",
+      "hash": "b82b4aab2bd5ee03e7ceffe702e5c2ec595c4ef10546c4ca7a873e4d0a29c7cb",
+      "browser": "159.0.4402.55",
+      "machine": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+        "hardwareConcurrency": 12,
+        "devicePixelRatio": 1.0000000149011612,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4050 Laptop GPU (0x000028E1) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "cold": {
+        "navigationToClickMs": 719.9,
+        "clickToHudMs": 4192.6,
+        "clickToTwoRafMs": 4786,
+        "trusted": true,
+        "liveAtClick": false
+      },
+      "warm": {
+        "navigationToClickMs": 5915.3,
+        "clickToHudMs": 2.2,
+        "clickToTwoRafMs": 12.5,
+        "trusted": true,
+        "liveAtClick": true
+      },
+      "errors": [],
+      "requests": []
+    },
+    {
+      "label": "candidate",
+      "hash": "b82b4aab2bd5ee03e7ceffe702e5c2ec595c4ef10546c4ca7a873e4d0a29c7cb",
+      "browser": "159.0.4402.55",
+      "machine": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+        "hardwareConcurrency": 12,
+        "devicePixelRatio": 1.0000000149011612,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4050 Laptop GPU (0x000028E1) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "cold": {
+        "navigationToClickMs": 509.8,
+        "clickToHudMs": 4490.5,
+        "clickToTwoRafMs": 5075.6,
+        "trusted": true,
+        "liveAtClick": false
+      },
+      "warm": {
+        "navigationToClickMs": 6088.6,
+        "clickToHudMs": 2.3,
+        "clickToTwoRafMs": 10.7,
+        "trusted": true,
+        "liveAtClick": true
+      },
+      "errors": [],
+      "requests": []
+    },
+    {
+      "label": "approved",
+      "hash": "cc6a90c37453dc8a0234c6e0bdadf8b326b810f7a6cb6da033b02f5f68f7ad8e",
+      "browser": "159.0.4402.55",
+      "machine": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+        "hardwareConcurrency": 12,
+        "devicePixelRatio": 1.0000000149011612,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4050 Laptop GPU (0x000028E1) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "cold": {
+        "navigationToClickMs": 731.9,
+        "clickToHudMs": 3207.6,
+        "clickToTwoRafMs": 4273.1,
+        "trusted": true,
+        "liveAtClick": false
+      },
+      "warm": {
+        "navigationToClickMs": 10325.6,
+        "clickToHudMs": 2.3,
+        "clickToTwoRafMs": 10.4,
+        "trusted": true,
+        "liveAtClick": true
+      },
+      "errors": [],
+      "requests": []
+    }
+  ]
+}

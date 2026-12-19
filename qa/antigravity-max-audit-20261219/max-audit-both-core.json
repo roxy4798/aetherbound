@@ -1,0 +1,542 @@
+{
+  "sha": "6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf",
+  "timestamp": "2026-12-19T06:06:41.289Z",
+  "results": {
+    "chrome": {
+      "core": {
+        "channel": "chrome",
+        "sha": "6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf",
+        "pageErrors": [],
+        "consoleErrors": [],
+        "externalReqs": [],
+        "checks": {
+          "webgl": {
+            "fog": "ebc6a8",
+            "key": "ffe2b4",
+            "rim": "78dcff",
+            "dpr": 0.9200000137090684,
+            "glError": 0,
+            "webgl2": true,
+            "programs": 86,
+            "geometries": 169,
+            "textures": 49
+          },
+          "modals": [
+            {
+              "btn": "#help",
+              "vis": true,
+              "closed": true
+            },
+            {
+              "btn": "#ranks",
+              "vis": true,
+              "closed": true
+            },
+            {
+              "btn": "#settings",
+              "vis": true,
+              "closed": true
+            }
+          ],
+          "routes": {
+            "ariaLiveCount": 3,
+            "uniqueFogs": 3,
+            "beforeArrow": "Dawn",
+            "afterArrow": "Tempest",
+            "climates": [
+              {
+                "route": "Dawn",
+                "fog": "ebc6a8",
+                "key": "ffe2b4"
+              },
+              {
+                "route": "Tempest",
+                "fog": "28476e",
+                "key": "9cc8ff"
+              },
+              {
+                "route": "Solstice",
+                "fog": "6e2c38",
+                "key": "ff8254"
+              }
+            ]
+          },
+          "loadouts": [
+            {
+              "i": 0,
+              "nova": 156.25,
+              "counter": 356.25,
+              "frostCd": 8.5,
+              "stormCd": 9.5,
+              "riftDmg": 18.24,
+              "ascGain": 3.2
+            },
+            {
+              "i": 1,
+              "nova": 125,
+              "counter": 285,
+              "frostCd": 6.63,
+              "stormCd": 7.41,
+              "riftDmg": 18.24,
+              "ascGain": 3.2
+            },
+            {
+              "i": 2,
+              "nova": 125,
+              "counter": 285,
+              "frostCd": 8.5,
+              "stormCd": 9.5,
+              "riftDmg": 22.799999999999997,
+              "ascGain": 4.16
+            }
+          ],
+          "controlsSync": true,
+          "audio": {
+            "clipsReady": true,
+            "totalDecoded": 60,
+            "voices": {
+              "gullet": {
+                "exists": true,
+                "dur": 0.95,
+                "peak": 0.7209,
+                "hasNaN": false,
+                "played": true
+              },
+              "cry": {
+                "exists": true,
+                "dur": 1.12,
+                "peak": 0.8423,
+                "hasNaN": false,
+                "played": true
+              },
+              "hollow": {
+                "exists": true,
+                "dur": 1.75,
+                "peak": 0.7227,
+                "hasNaN": false,
+                "played": true
+              },
+              "answer": {
+                "exists": true,
+                "dur": 1.42,
+                "peak": 0.721,
+                "hasNaN": false,
+                "played": true
+              },
+              "bellows": {
+                "exists": true,
+                "dur": 1.62,
+                "peak": 0.7024,
+                "hasNaN": false,
+                "played": true
+              },
+              "roar": {
+                "exists": true,
+                "dur": 2.35,
+                "peak": 0.7636,
+                "hasNaN": false,
+                "played": true
+              },
+              "infernum": {
+                "exists": true,
+                "dur": 2.85,
+                "peak": 0.7297,
+                "hasNaN": false,
+                "played": true
+              },
+              "vesperHurt": {
+                "exists": true,
+                "dur": 0.84,
+                "peak": 0.7347,
+                "hasNaN": false,
+                "played": true
+              },
+              "vesperUltCharge": {
+                "exists": true,
+                "dur": 1.58,
+                "peak": 0.7172,
+                "hasNaN": false,
+                "played": true
+              },
+              "vesperDefeat": {
+                "exists": true,
+                "dur": 2.25,
+                "peak": 0.7553,
+                "hasNaN": false,
+                "played": true
+              }
+            },
+            "softBus": {
+              "busBefore": 1,
+              "busSoft": 0.6012062430381775,
+              "busAfter": 0.9989345073699951
+            }
+          },
+          "adaptiveQuality": {
+            "dprStart": 0.9200000137090684,
+            "afterTransient": {
+              "val": ".92",
+              "dpr": 0.9200000137090684
+            },
+            "afterSustained": {
+              "val": ".72",
+              "dpr": 0.720000010728836
+            },
+            "afterManual": {
+              "val": ".92",
+              "dpr": 0.9200000137090684,
+              "autoBudget": false
+            }
+          },
+          "fullscreenRejections": [],
+          "combat": {
+            "starfireBeat": 2,
+            "starfireDamage": 8,
+            "dashActive": true,
+            "shieldActive": true,
+            "wingsShieldExact": true,
+            "frostStormDamage": 399.25,
+            "riftBladeActive": true,
+            "linnAscended": true,
+            "wingsUltExact": true,
+            "solarJudgement": true,
+            "vesperEvolved": true
+          },
+          "finaleFull": {
+            "activeMid": true,
+            "doneFlag": true,
+            "afterActive": false,
+            "afterDone": false
+          },
+          "finaleSkip": {
+            "activeMid": true,
+            "skipReadyMid": true,
+            "canSkip": true,
+            "afterActive": false,
+            "afterDone": false
+          },
+          "defeatReset": {
+            "hp": 100,
+            "score": 0,
+            "phase": 0,
+            "atomic": false,
+            "linnEvo": 0,
+            "vesperEvo": 0,
+            "particles": 0
+          },
+          "pauseRestart": {
+            "pausedMode": "pause",
+            "afterMode": "play",
+            "hp": 100,
+            "score": 0,
+            "phase": 0,
+            "particles": 0
+          },
+          "homeCycles": [
+            {
+              "mode": "title",
+              "atomic": false,
+              "linnEvo": 0,
+              "vesperEvo": 0,
+              "particles": 0,
+              "hudEvolved": ""
+            },
+            {
+              "mode": "title",
+              "atomic": false,
+              "linnEvo": 0,
+              "vesperEvo": 0,
+              "particles": 0,
+              "hudEvolved": ""
+            },
+            {
+              "mode": "title",
+              "atomic": false,
+              "linnEvo": 0,
+              "vesperEvo": 0,
+              "particles": 0,
+              "hudEvolved": ""
+            }
+          ],
+          "accessibility": {
+            "layoutIssues": [],
+            "a11yToggles": {
+              "flashOp": "0",
+              "hold": 0
+            }
+          },
+          "unhandledRejections": []
+        },
+        "defects": []
+      }
+    },
+    "msedge": {
+      "core": {
+        "channel": "msedge",
+        "sha": "6639a210a7b14387674f17774a279e8aa59fc4966ddafc37f09a9f7e16e921bf",
+        "pageErrors": [],
+        "consoleErrors": [],
+        "externalReqs": [],
+        "checks": {
+          "webgl": {
+            "fog": "ebc6a8",
+            "key": "ffe2b4",
+            "rim": "78dcff",
+            "dpr": 0.9200000137090684,
+            "glError": 0,
+            "webgl2": true,
+            "programs": 86,
+            "geometries": 169,
+            "textures": 49
+          },
+          "modals": [
+            {
+              "btn": "#help",
+              "vis": true,
+              "closed": true
+            },
+            {
+              "btn": "#ranks",
+              "vis": true,
+              "closed": true
+            },
+            {
+              "btn": "#settings",
+              "vis": true,
+              "closed": true
+            }
+          ],
+          "routes": {
+            "ariaLiveCount": 3,
+            "uniqueFogs": 3,
+            "beforeArrow": "Dawn",
+            "afterArrow": "Tempest",
+            "climates": [
+              {
+                "route": "Dawn",
+                "fog": "ebc6a8",
+                "key": "ffe2b4"
+              },
+              {
+                "route": "Tempest",
+                "fog": "28476e",
+                "key": "9cc8ff"
+              },
+              {
+                "route": "Solstice",
+                "fog": "6e2c38",
+                "key": "ff8254"
+              }
+            ]
+          },
+          "loadouts": [
+            {
+              "i": 0,
+              "nova": 156.25,
+              "counter": 356.25,
+              "frostCd": 8.5,
+              "stormCd": 9.5,
+              "riftDmg": 18.24,
+              "ascGain": 3.2
+            },
+            {
+              "i": 1,
+              "nova": 125,
+              "counter": 285,
+              "frostCd": 6.63,
+              "stormCd": 7.41,
+              "riftDmg": 18.24,
+              "ascGain": 3.2
+            },
+            {
+              "i": 2,
+              "nova": 125,
+              "counter": 285,
+              "frostCd": 8.5,
+              "stormCd": 9.5,
+              "riftDmg": 22.799999999999997,
+              "ascGain": 4.16
+            }
+          ],
+          "controlsSync": true,
+          "audio": {
+            "clipsReady": true,
+            "totalDecoded": 60,
+            "voices": {
+              "gullet": {
+                "exists": true,
+                "dur": 0.95,
+                "peak": 0.7209,
+                "hasNaN": false,
+                "played": true
+              },
+              "cry": {
+                "exists": true,
+                "dur": 1.12,
+                "peak": 0.8423,
+                "hasNaN": false,
+                "played": true
+              },
+              "hollow": {
+                "exists": true,
+                "dur": 1.75,
+                "peak": 0.7227,
+                "hasNaN": false,
+                "played": true
+              },
+              "answer": {
+                "exists": true,
+                "dur": 1.42,
+                "peak": 0.721,
+                "hasNaN": false,
+                "played": true
+              },
+              "bellows": {
+                "exists": true,
+                "dur": 1.62,
+                "peak": 0.7024,
+                "hasNaN": false,
+                "played": true
+              },
+              "roar": {
+                "exists": true,
+                "dur": 2.35,
+                "peak": 0.7636,
+                "hasNaN": false,
+                "played": true
+              },
+              "infernum": {
+                "exists": true,
+                "dur": 2.85,
+                "peak": 0.7297,
+                "hasNaN": false,
+                "played": true
+              },
+              "vesperHurt": {
+                "exists": true,
+                "dur": 0.84,
+                "peak": 0.7347,
+                "hasNaN": false,
+                "played": true
+              },
+              "vesperUltCharge": {
+                "exists": true,
+                "dur": 1.58,
+                "peak": 0.7172,
+                "hasNaN": false,
+                "played": true
+              },
+              "vesperDefeat": {
+                "exists": true,
+                "dur": 2.25,
+                "peak": 0.7553,
+                "hasNaN": false,
+                "played": true
+              }
+            },
+            "softBus": {
+              "busBefore": 1,
+              "busSoft": 0.6010688543319702,
+              "busAfter": 0.9991631507873535
+            }
+          },
+          "adaptiveQuality": {
+            "dprStart": 0.9200000137090684,
+            "afterTransient": {
+              "val": ".92",
+              "dpr": 0.9200000137090684
+            },
+            "afterSustained": {
+              "val": ".72",
+              "dpr": 0.720000010728836
+            },
+            "afterManual": {
+              "val": ".92",
+              "dpr": 0.9200000137090684,
+              "autoBudget": false
+            }
+          },
+          "fullscreenRejections": [],
+          "combat": {
+            "starfireBeat": 2,
+            "starfireDamage": 8,
+            "dashActive": true,
+            "shieldActive": true,
+            "wingsShieldExact": true,
+            "frostStormDamage": 399.25,
+            "riftBladeActive": true,
+            "linnAscended": true,
+            "wingsUltExact": true,
+            "solarJudgement": true,
+            "vesperEvolved": true
+          },
+          "finaleFull": {
+            "activeMid": true,
+            "doneFlag": true,
+            "afterActive": false,
+            "afterDone": false
+          },
+          "finaleSkip": {
+            "activeMid": true,
+            "skipReadyMid": true,
+            "canSkip": true,
+            "afterActive": false,
+            "afterDone": false
+          },
+          "defeatReset": {
+            "hp": 100,
+            "score": 0,
+            "phase": 0,
+            "atomic": false,
+            "linnEvo": 0,
+            "vesperEvo": 0,
+            "particles": 0
+          },
+          "pauseRestart": {
+            "pausedMode": "pause",
+            "afterMode": "play",
+            "hp": 100,
+            "score": 0,
+            "phase": 0,
+            "particles": 0
+          },
+          "homeCycles": [
+            {
+              "mode": "title",
+              "atomic": false,
+              "linnEvo": 0,
+              "vesperEvo": 0,
+              "particles": 0,
+              "hudEvolved": ""
+            },
+            {
+              "mode": "title",
+              "atomic": false,
+              "linnEvo": 0,
+              "vesperEvo": 0,
+              "particles": 0,
+              "hudEvolved": ""
+            },
+            {
+              "mode": "title",
+              "atomic": false,
+              "linnEvo": 0,
+              "vesperEvo": 0,
+              "particles": 0,
+              "hudEvolved": ""
+            }
+          ],
+          "accessibility": {
+            "layoutIssues": [],
+            "a11yToggles": {
+              "flashOp": "0",
+              "hold": 0
+            }
+          },
+          "unhandledRejections": []
+        },
+        "defects": []
+      }
+    }
+  }
+}
